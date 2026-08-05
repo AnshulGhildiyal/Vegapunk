@@ -1,0 +1,462 @@
+{
+  "RELIANCE": {
+    "score": -0.0367,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Other Restructuring"
+  },
+  "TCS": {
+    "score": -0.0329,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Copy of Newspaper Publication"
+  },
+  "INFY": {
+    "score": -0.0466,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Updates"
+  },
+  "ICICIBANK": {
+    "score": -0.0386,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Copy of Newspaper Publication"
+  },
+  "HINDUNILVR": {
+    "score": -0.0282,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates"
+  },
+  "ITC": {
+    "score": -0.0313,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] General Updates"
+  },
+  "BHARTIARTL": {
+    "score": -0.1401,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NSE] Change in Auditors"
+  },
+  "KOTAKBANK": {
+    "score": -0.0419,
+    "reasoning": "Based on 3 headlines",
+    "key_signal": "[NSE] Shareholders meeting"
+  },
+  "LT": {
+    "score": -0.0528,
+    "reasoning": "Based on 4 headlines",
+    "key_signal": "[NSE] Bagging/Receiving of orders/contracts"
+  },
+  "AXISBANK": {
+    "score": -0.02,
+    "reasoning": "Based on 6 headlines",
+    "key_signal": "[NSE] General Updates"
+  },
+  "ASIANPAINT": {
+    "score": -0.0282,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates"
+  },
+  "TITAN": {
+    "score": -0.0143,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Credit Rating"
+  },
+  "BAJFINANCE": {
+    "score": -0.0282,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates"
+  },
+  "WIPRO": {
+    "score": -0.0282,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates"
+  },
+  "NESTLEIND": {
+    "score": -0.0302,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Investor Presentation"
+  },
+  "ONGC": {
+    "score": -0.0367,
+    "reasoning": "Based on 4 headlines",
+    "key_signal": "[NSE] Press Release"
+  },
+  "NTPC": {
+    "score": -0.0446,
+    "reasoning": "Based on 3 headlines",
+    "key_signal": "[NSE] Updates"
+  },
+  "POWERGRID": {
+    "score": -0.0382,
+    "reasoning": "Based on 3 headlines",
+    "key_signal": "[NSE] Acquisition"
+  },
+  "SUNPHARMA": {
+    "score": -0.0219,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Sun Pharma shares slip post Q4; analysts cautious on near-term upside - Business Standard"
+  },
+  "HCLTECH": {
+    "score": -0.0473,
+    "reasoning": "Based on 4 headlines",
+    "key_signal": "[NSE] Updates"
+  },
+  "TATASTEEL": {
+    "score": -0.0386,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Copy of Newspaper Publication"
+  },
+  "ADANIENT": {
+    "score": -0.0542,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Acquisition"
+  },
+  "ADANIPORTS": {
+    "score": -0.0428,
+    "reasoning": "Based on 3 headlines",
+    "key_signal": "[NSE] Monthly Business Updates"
+  },
+  "BAJAJFINSV": {
+    "score": -0.0446,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Shareholders meeting"
+  },
+  "DRREDDY": {
+    "score": -0.0447,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Press Release"
+  },
+  "CIPLA": {
+    "score": -0.035,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] General Updates"
+  },
+  "HINDALCO": {
+    "score": -0.0174,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Credit Rating- Others"
+  },
+  "INDUSINDBK": {
+    "score": -0.1823,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Change in Director(s)"
+  },
+  "JSWSTEEL": {
+    "score": -0.0313,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] General Updates"
+  },
+  "M&M": {
+    "score": -0.0464,
+    "reasoning": "Based on 3 headlines",
+    "key_signal": "[NSE] Monthly Business Updates"
+  },
+  "COALINDIA": {
+    "score": -0.1476,
+    "reasoning": "Based on 4 headlines",
+    "key_signal": "[NSE] Change in Management"
+  },
+  "BPCL": {
+    "score": -0.194,
+    "reasoning": "Based on 3 headlines",
+    "key_signal": "[NSE] Change in Management"
+  },
+  "HDFCLIFE": {
+    "score": -0.0282,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates"
+  },
+  "UPL": {
+    "score": -0.1519,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NSE] Change in Management"
+  },
+  "PIDILITIND": {
+    "score": -0.0404,
+    "reasoning": "Based on 4 headlines",
+    "key_signal": "[NSE] Press Release"
+  },
+  "HAVELLS": {
+    "score": -0.3399,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Change in Management"
+  },
+  "MARICO": {
+    "score": -0.0395,
+    "reasoning": "Based on 3 headlines",
+    "key_signal": "[NSE] Updates"
+  },
+  "DABUR": {
+    "score": -0.1198,
+    "reasoning": "Based on 5 headlines",
+    "key_signal": "[NSE] Action(s) initiated or orders passed"
+  },
+  "TORNTPHARM": {
+    "score": -0.1786,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Change in Director(s)"
+  },
+  "LUPIN": {
+    "score": -0.0446,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Shareholders meeting"
+  },
+  "BIOCON": {
+    "score": -0.0403,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Press Release"
+  },
+  "AUROPHARMA": {
+    "score": -0.0391,
+    "reasoning": "Based on 3 headlines",
+    "key_signal": "[NSE] Shareholders meeting"
+  },
+  "GLENMARK": {
+    "score": -0.0329,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Copy of Newspaper Publication"
+  },
+  "HDFCAMC": {
+    "score": -0.4304,
+    "reasoning": "Based on 3 headlines",
+    "key_signal": "[NSE] Change in Management"
+  },
+  "ICICIGI": {
+    "score": -0.0291,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Updates"
+  },
+  "ICICIPRULI": {
+    "score": -0.022,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] General Updates"
+  },
+  "SBICARD": {
+    "score": -0.039,
+    "reasoning": "Based on 4 headlines",
+    "key_signal": "[NSE] Shareholders meeting"
+  },
+  "CHOLAFIN": {
+    "score": -0.0282,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates"
+  },
+  "M&MFIN": {
+    "score": -0.0433,
+    "reasoning": "Based on 9 headlines",
+    "key_signal": "[NEWS] Mahindra Finance shares slip over 4% as profit falls 9% YoY to \u20b9563 crore - upstox.com"
+  },
+  "LICHSGFIN": {
+    "score": -0.0446,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Shareholders meeting"
+  },
+  "RECLTD": {
+    "score": -0.591,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Change in Management"
+  },
+  "PFC": {
+    "score": -0.035,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] General Updates"
+  },
+  "IRFC": {
+    "score": -0.0391,
+    "reasoning": "Based on 3 headlines",
+    "key_signal": "[NSE] Shareholders meeting"
+  },
+  "HUDCO": {
+    "score": -0.0386,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Copy of Newspaper Publication"
+  },
+  "MUTHOOTFIN": {
+    "score": -0.0372,
+    "reasoning": "Based on 8 headlines",
+    "key_signal": "[NSE] Press Release"
+  },
+  "SHRIRAMFIN": {
+    "score": -0.59,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Suspension of Trading"
+  },
+  "INDIAMART": {
+    "score": -0.0341,
+    "reasoning": "Based on 4 headlines",
+    "key_signal": "[NSE] Acquisition"
+  },
+  "NAUKRI": {
+    "score": -0.0366,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Copy of Newspaper Publication"
+  },
+  "PAYTM": {
+    "score": -0.0065,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] ESOP/ESOS/ESPS"
+  },
+  "NYKAA": {
+    "score": -0.0404,
+    "reasoning": "Based on 8 headlines",
+    "key_signal": "[NSE] Updates"
+  },
+  "DELHIVERY": {
+    "score": -0.0114,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] General Updates"
+  },
+  "CONCOR": {
+    "score": -0.3051,
+    "reasoning": "Based on 3 headlines",
+    "key_signal": "[NSE] Change in Management"
+  },
+  "TATAPOWER": {
+    "score": -0.5599,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company"
+  },
+  "ADANIGREEN": {
+    "score": -0.035,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] General Updates"
+  },
+  "TORNTPOWER": {
+    "score": -0.0379,
+    "reasoning": "Based on 6 headlines",
+    "key_signal": "[NSE] Press Release"
+  },
+  "CESC": {
+    "score": -0.0466,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Updates"
+  },
+  "JSWENERGY": {
+    "score": -0.0319,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] General Updates"
+  },
+  "NHPC": {
+    "score": -0.0391,
+    "reasoning": "Based on 4 headlines",
+    "key_signal": "[NSE] Record Date"
+  },
+  "SJVN": {
+    "score": -0.2897,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Change in Management"
+  },
+  "OBEROIRLTY": {
+    "score": -0.0565,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Appointment"
+  },
+  "DLF": {
+    "score": -0.0794,
+    "reasoning": "Based on 9 headlines",
+    "key_signal": "[NSE] Change in Management"
+  },
+  "GODREJPROP": {
+    "score": -0.0614,
+    "reasoning": "Based on 9 headlines",
+    "key_signal": "[NSE] Amalgamation/Merger"
+  },
+  "PHOENIXLTD": {
+    "score": -0.0282,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates"
+  },
+  "ZYDUSLIFE": {
+    "score": -0.0374,
+    "reasoning": "Based on 5 headlines",
+    "key_signal": "[NSE] Press Release"
+  },
+  "GLAXO": {
+    "score": -0.2007,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NSE] Change in Management"
+  },
+  "TATACHEM": {
+    "score": -0.0282,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates"
+  },
+  "DEEPAKNTR": {
+    "score": -0.1603,
+    "reasoning": "Based on 4 headlines",
+    "key_signal": "[NSE] Change in Management"
+  },
+  "GNFC": {
+    "score": -0.1683,
+    "reasoning": "Based on 6 headlines",
+    "key_signal": "[NSE] Effect(s) on listed entity due to changed regulatory  framework applicable"
+  },
+  "PETRONET": {
+    "score": -0.035,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] General Updates"
+  },
+  "GAIL": {
+    "score": -0.0329,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Copy of Newspaper Publication"
+  },
+  "IOC": {
+    "score": -0.0494,
+    "reasoning": "Based on 3 headlines",
+    "key_signal": "[NSE] Updates"
+  },
+  "VEDL": {
+    "score": -0.0282,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates"
+  },
+  "NMDC": {
+    "score": -0.0605,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Monthly Business Updates"
+  },
+  "SAIL": {
+    "score": -0.0282,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates"
+  },
+  "NATIONALUM": {
+    "score": -0.0316,
+    "reasoning": "Based on 3 headlines",
+    "key_signal": "[NSE] Copy of Newspaper Publication"
+  },
+  "MGL": {
+    "score": -0.0404,
+    "reasoning": "Based on 5 headlines",
+    "key_signal": "[NSE] Record Date"
+  },
+  "DMART": {
+    "score": -0.0435,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Updates"
+  },
+  "BATAINDIA": {
+    "score": -0.0282,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates"
+  },
+  "MANYAVAR": {
+    "score": -0.0282,
+    "reasoning": "Based on 3 headlines",
+    "key_signal": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates"
+  },
+  "CANFINHOME": {
+    "score": -0.0329,
+    "reasoning": "Based on 4 headlines",
+    "key_signal": "[NSE] General Updates"
+  },
+  "NH": {
+    "score": -0.0305,
+    "reasoning": "Based on 5 headlines",
+    "key_signal": "[NSE] Copy of Newspaper Publication"
+  },
+  "MFSL": {
+    "score": -0.0453,
+    "reasoning": "Based on 3 headlines",
+    "key_signal": "[NSE] Updates"
+  }
+}
