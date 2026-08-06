@@ -1,0 +1,492 @@
+{
+  "TCS": {
+    "score": -0.0329,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Copy of Newspaper Publication"
+  },
+  "INFY": {
+    "score": -0.0644,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Infosys shares down 5%, hit 52-week low: Why IT stock tumbled after Q4 results - India Today"
+  },
+  "ICICIBANK": {
+    "score": -0.0824,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Bank Nifty extends losses, down nearly 500 points in afternoon; ICICI Bank, HDFC Bank stocks "
+  },
+  "HINDUNILVR": {
+    "score": -0.0282,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates"
+  },
+  "ITC": {
+    "score": -0.0282,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates"
+  },
+  "BHARTIARTL": {
+    "score": -0.1401,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NSE] Change in Auditors"
+  },
+  "LT": {
+    "score": -0.0479,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] L&T ESOP Allotment; Shares Fall 1.14% to \u20b94,053 - HDFC Sky"
+  },
+  "AXISBANK": {
+    "score": -0.02,
+    "reasoning": "Based on 6 headlines",
+    "key_signal": "[NSE] General Updates"
+  },
+  "ASIANPAINT": {
+    "score": -0.0282,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates"
+  },
+  "TITAN": {
+    "score": -0.0143,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Credit Rating"
+  },
+  "BAJFINANCE": {
+    "score": -0.0282,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates"
+  },
+  "WIPRO": {
+    "score": -0.0282,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates"
+  },
+  "NESTLEIND": {
+    "score": -0.0302,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Investor Presentation"
+  },
+  "ONGC": {
+    "score": 0.0843,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] ONGC, Oil India fall up to 2% as Brent crude drops below $90 on Middle East peace hopes - Mon"
+  },
+  "NTPC": {
+    "score": -0.0446,
+    "reasoning": "Based on 3 headlines",
+    "key_signal": "[NSE] Updates"
+  },
+  "POWERGRID": {
+    "score": 0.1225,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Here's why Power Grid Corporation share price rose 4% in trade on Feb 2 - Business Standard"
+  },
+  "TECHM": {
+    "score": -0.1926,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Sensex, Nifty open lower as IT stocks continue fall; TCS, TechM down 2% - India Today"
+  },
+  "SUNPHARMA": {
+    "score": -0.0738,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Sun Pharma shares slip post Q4; analysts cautious on near-term upside - Business Standard"
+  },
+  "HCLTECH": {
+    "score": -0.1988,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] IT Stocks Plunge: Tech Mahindra, HCL Tech Down 4% - Rediff MoneyWiz"
+  },
+  "TATASTEEL": {
+    "score": 0.095,
+    "reasoning": "Based on 9 headlines",
+    "key_signal": "[NEWS] John Cockerill India shares rally over 4% after Tata Steel contract win - Upstox"
+  },
+  "ADANIENT": {
+    "score": 0.192,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Adani Enterprises NSE ADANIENT Shares Gain Attention as Market Moves Trigger Fresh Investor C"
+  },
+  "ADANIPORTS": {
+    "score": -0.1231,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Adani Ports, Aegis Vopak fall up to 6%; shipping, logistics stocks sink on Strait of Hormuz d"
+  },
+  "BAJAJFINSV": {
+    "score": -0.0446,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Shareholders meeting"
+  },
+  "CIPLA": {
+    "score": -0.035,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] General Updates"
+  },
+  "GRASIM": {
+    "score": 0.1468,
+    "reasoning": "Based on 9 headlines",
+    "key_signal": "[NEWS] Some Shareholders Feeling Restless Over Grasim Industries Limited's (NSE:GRASIM) P/E Ratio - "
+  },
+  "HINDALCO": {
+    "score": -0.0174,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Credit Rating- Others"
+  },
+  "INDUSINDBK": {
+    "score": -0.1837,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Investors in IndusInd Bank (NSE:INDUSINDBK) from three years ago are still down 24%, even aft"
+  },
+  "JSWSTEEL": {
+    "score": -0.0282,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates"
+  },
+  "M&M": {
+    "score": 0.1607,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Those who invested in Mahindra & Mahindra (NSE:M&M) five years ago are up 321% - simplywall.s"
+  },
+  "COALINDIA": {
+    "score": 0.0339,
+    "reasoning": "Based on 9 headlines",
+    "key_signal": "[NEWS] Coal India Shares Fall 6% as Govt Launches OFS at 10% Discount - Equitypandit"
+  },
+  "BPCL": {
+    "score": -0.0394,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Shareholders meeting"
+  },
+  "TATACONSUM": {
+    "score": 0.1568,
+    "reasoning": "Based on 9 headlines",
+    "key_signal": "[NEWS] Tata Consumer Products shares rose 7.8% after healthy Q4 results; here's what experts predict"
+  },
+  "HDFCLIFE": {
+    "score": -0.0282,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates"
+  },
+  "UPL": {
+    "score": -0.1299,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NSE] Change in Management"
+  },
+  "PIDILITIND": {
+    "score": 0.0416,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Pidilite Industries (NSE:PIDILITIND) shareholders have earned a 11% CAGR over the last five y"
+  },
+  "HAVELLS": {
+    "score": -0.3399,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Change in Management"
+  },
+  "BERGEPAINT": {
+    "score": 0.0096,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Is Berger Paints India Limited's (NSE:BERGEPAINT) Stock's Recent Performance A Reflection Of "
+  },
+  "MARICO": {
+    "score": -0.0415,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Marico Share Slips Over 1% After Giving Up Early Gains Despite Strong Q1 Business Update - HD"
+  },
+  "DABUR": {
+    "score": -0.0307,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Dabur India Consolidated June 2026 Net Sales at Rs 3,764.39 crore, up 10.57% Y-o-Y - Moneycon"
+  },
+  "TORNTPHARM": {
+    "score": 0.1233,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Torrent Pharma shares soar 6% to 52-week high post Q3 results, dividend declared; check numbe"
+  },
+  "LUPIN": {
+    "score": 0.0874,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Nifty Pharma hits 52-wk high; Wockhardt up 15%, Laurus, Lupin at new peaks - Business Standar"
+  },
+  "BIOCON": {
+    "score": -0.2062,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Biocon's (NSE:BIOCON) Weak Earnings May Only Reveal A Part Of The Whole Picture - simplywall."
+  },
+  "AUROPHARMA": {
+    "score": 0.1627,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Aurobindo Pharma Limited (NSE:AUROPHARMA) Released Earnings Last Week And Analysts Lifted The"
+  },
+  "GLENMARK": {
+    "score": -0.0282,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates"
+  },
+  "LALPATHLAB": {
+    "score": 0.2203,
+    "reasoning": "Based on 9 headlines",
+    "key_signal": "[NEWS] Dr Lal PathLab Consolidated March 2026 Net Sales at Rs 702.70 crore, up 16.61% Y-o-Y - Moneyc"
+  },
+  "APOLLOTYRE": {
+    "score": -0.2508,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] MRF, Ceat, JK Tyre, Apollo Tyres: Tyre stocks fall on spike in crude oil price - Upstox"
+  },
+  "HDFCAMC": {
+    "score": -0.4304,
+    "reasoning": "Based on 3 headlines",
+    "key_signal": "[NSE] Change in Management"
+  },
+  "ICICIGI": {
+    "score": -0.0291,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Updates"
+  },
+  "ICICIPRULI": {
+    "score": 0.162,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] ICICI Pru Life shares slip 3% despite healthy Q2 show; buy, sell or hold? - Business Standard"
+  },
+  "SBICARD": {
+    "score": -0.0391,
+    "reasoning": "Based on 3 headlines",
+    "key_signal": "[NSE] Shareholders meeting"
+  },
+  "CHOLAFIN": {
+    "score": -0.0282,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates"
+  },
+  "M&MFIN": {
+    "score": -0.2984,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Amalgamation/Merger"
+  },
+  "LICHSGFIN": {
+    "score": 0.1487,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Lacklustre Performance Is Driving LIC Housing Finance Limited's (NSE:LICHSGFIN) Low P/E - sim"
+  },
+  "RECLTD": {
+    "score": -0.591,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Change in Management"
+  },
+  "PFC": {
+    "score": -0.035,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] General Updates"
+  },
+  "IRFC": {
+    "score": -0.0989,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] IRFC Share Price Fall 2.29% In Early Trade as OFS Overhang Persists - HDFC Sky"
+  },
+  "HUDCO": {
+    "score": -0.3808,
+    "reasoning": "Based on 9 headlines",
+    "key_signal": "[NEWS] HUDCO Faces \u20b95.43 Lakh Fine from BSE and NSE for Board Composition Non-Compliance - scanx.tra"
+  },
+  "MUTHOOTFIN": {
+    "score": -0.0358,
+    "reasoning": "Based on 4 headlines",
+    "key_signal": "[NSE] Copy of Newspaper Publication"
+  },
+  "SHRIRAMFIN": {
+    "score": -0.59,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Suspension of Trading"
+  },
+  "INDIAMART": {
+    "score": -0.0189,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NSE] Acquisition"
+  },
+  "NAUKRI": {
+    "score": -0.035,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] General Updates"
+  },
+  "PAYTM": {
+    "score": -0.0065,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] ESOP/ESOS/ESPS"
+  },
+  "NYKAA": {
+    "score": 0.0293,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Nykaa hits 52-week high on strong Q4, pares gains later; brokerages hike TP - Business Standa"
+  },
+  "DELHIVERY": {
+    "score": -0.0114,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] General Updates"
+  },
+  "IRCTC": {
+    "score": -0.2734,
+    "reasoning": "Based on 9 headlines",
+    "key_signal": "[NEWS] SpiceJet, IRCTC, Indian Hotels, other tourism-related shares extend losses as US-Iran tension"
+  },
+  "CONCOR": {
+    "score": -0.0282,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates"
+  },
+  "TORNTPOWER": {
+    "score": -0.1382,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Torrent Power shares tank 9% as earnings fail to impress; here\u2019s what investors should know f"
+  },
+  "CESC": {
+    "score": 0.1688,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] The total return for CESC (NSE:CESC) investors has risen faster than earnings growth over the"
+  },
+  "JSWENERGY": {
+    "score": -0.1431,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] JSW Energy Sells JSW Steel Stake; Shares Slip 1.12% - HDFC Sky"
+  },
+  "NHPC": {
+    "score": -0.1491,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] NHPC (NSE:NHPC) Has A Somewhat Strained Balance Sheet - simplywall.st"
+  },
+  "SJVN": {
+    "score": -0.0338,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] SJVN Share Price Today Down 7% - Equitymaster"
+  },
+  "OBEROIRLTY": {
+    "score": -0.0813,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Oberoi Realty Q2 Profit Jumps 29%; Revenue Up 34.8% YoY - HDFC Sky"
+  },
+  "DLF": {
+    "score": -0.0794,
+    "reasoning": "Based on 9 headlines",
+    "key_signal": "[NSE] Change in Management"
+  },
+  "GODREJPROP": {
+    "score": -0.0563,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NSE] Amalgamation/Merger"
+  },
+  "PHOENIXLTD": {
+    "score": -0.0282,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates"
+  },
+  "ZYDUSLIFE": {
+    "score": -0.0361,
+    "reasoning": "Based on 4 headlines",
+    "key_signal": "[NSE] Press Release"
+  },
+  "GLAXO": {
+    "score": -0.1796,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NSE] Change in Management"
+  },
+  "GRANULES": {
+    "score": 0.3755,
+    "reasoning": "Based on 9 headlines",
+    "key_signal": "[NEWS] Granules India Standalone March 2026 Net Sales at Rs 876.82 crore, up 14.17% Y-o-Y - Moneycon"
+  },
+  "TATACHEM": {
+    "score": -0.0282,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates"
+  },
+  "DEEPAKNTR": {
+    "score": -0.0479,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NSE] Change in Management"
+  },
+  "GNFC": {
+    "score": -0.0764,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Gujarat Narmada Valley Fertilizers & Chemicals Limited's (NSE:GNFC) 7.9% loss last week hit b"
+  },
+  "PETRONET": {
+    "score": -0.035,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] General Updates"
+  },
+  "GAIL": {
+    "score": -0.0279,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Declining Stock and Decent Financials: Is The Market Wrong About GAIL (India) Limited (NSE:GA"
+  },
+  "IOC": {
+    "score": -0.0386,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Copy of Newspaper Publication"
+  },
+  "VEDL": {
+    "score": -0.0282,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates"
+  },
+  "HINDZINC": {
+    "score": -0.044,
+    "reasoning": "Based on 9 headlines",
+    "key_signal": "[NEWS] Metal shares trade weak; Hindalco, Hind Zinc, Vedanta slip up to 4% | Markets News - Business"
+  },
+  "NATIONALUM": {
+    "score": -0.0316,
+    "reasoning": "Based on 3 headlines",
+    "key_signal": "[NSE] Copy of Newspaper Publication"
+  },
+  "MGL": {
+    "score": -0.0929,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Buzzing Stocks: Aditya Birla Lifestyle, MGL decline after Q4 results; Lenskart Solutions slip"
+  },
+  "WHIRLPOOL": {
+    "score": -0.0691,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Whirlpool India Surges 9.1% on 30-Year Parent Deal - HDFC Sky"
+  },
+  "DMART": {
+    "score": -0.0435,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Updates"
+  },
+  "TRENT": {
+    "score": -0.079,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Trent Q4 Profit Jumps 33%, Bonus Issue Announced; Shares Gain - HDFC Sky"
+  },
+  "BATAINDIA": {
+    "score": -0.0282,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates"
+  },
+  "MANYAVAR": {
+    "score": -0.0282,
+    "reasoning": "Based on 3 headlines",
+    "key_signal": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates"
+  },
+  "CANFINHOME": {
+    "score": 0.0019,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] With EPS Growth And More, Can Fin Homes (NSE:CANFINHOME) Makes An Interesting Case - simplywa"
+  },
+  "AAVAS": {
+    "score": 0.0968,
+    "reasoning": "Based on 9 headlines",
+    "key_signal": "[NEWS] Why Aavas Financiers Share Price is Falling - Equitymaster"
+  },
+  "FORTIS": {
+    "score": -0.1466,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Should Weakness in Fortis Healthcare Limited's (NSE:FORTIS) Stock Be Seen As A Sign That Mark"
+  },
+  "NH": {
+    "score": -0.0305,
+    "reasoning": "Based on 5 headlines",
+    "key_signal": "[NSE] Copy of Newspaper Publication"
+  },
+  "MFSL": {
+    "score": -0.041,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Updates"
+  }
+}

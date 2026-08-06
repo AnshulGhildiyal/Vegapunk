@@ -22,7 +22,7 @@
 | Regime | TRENDING (conf: 1.00) |
 | Directional Accuracy (10d) | 64.47% |
 | Max-Hold Win Rate | 67% |
-| Last Updated | 05-08-2026 |
+| Last Updated | 06-08-2026 |
 
 
 ---
