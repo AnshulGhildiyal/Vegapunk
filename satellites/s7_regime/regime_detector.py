@@ -28,6 +28,13 @@ def fetch_nifty_data(start: str = "2020-01-01") -> pd.DataFrame:
     df.index = pd.to_datetime(df.index)
     df = df[["Close"]].rename(columns={"Close": "nifty_close"})
     df = df.dropna()
+
+    if df.empty:
+        raise RuntimeError(
+            "[S7] No Nifty 50 data returned by yfinance — check network/DNS "
+            "connectivity, or verify '^NSEI' is still a valid ticker."
+        )
+
     logger.info(f"[S7] Nifty data: {len(df)} days ({df.index[0].date()} → {df.index[-1].date()})")
     return df
 
@@ -40,6 +47,13 @@ def fetch_vix_data(start: str = "2020-01-01") -> pd.DataFrame:
     df.index = pd.to_datetime(df.index)
     df = df[["Close"]].rename(columns={"Close": "india_vix"})
     df = df.dropna()
+
+    if df.empty:
+        raise RuntimeError(
+            "[S7] No India VIX data returned by yfinance — check network/DNS "
+            "connectivity, or verify '^INDIAVIX' is still a valid ticker."
+        )
+
     logger.info(f"[S7] VIX data: {len(df)} days")
     return df
 
@@ -56,6 +70,12 @@ def build_observation_matrix(end_date: date = None) -> pd.DataFrame:
     # Align on common dates
     df = nifty.join(vix, how="inner")
     df = df.sort_index()
+
+    if df.empty:
+        raise RuntimeError(
+            "[S7] Nifty and VIX data have no overlapping dates after join — "
+            "one of the two fetches likely returned stale or empty data."
+        )
 
     # Compute features
     closes = df["nifty_close"]

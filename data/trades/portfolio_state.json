@@ -4314,6 +4314,17 @@
       "total_return_pct": 5.65,
       "circuit_breaker": "CLEAR",
       "regime": "TRENDING"
+    },
+    {
+      "date": "2026-08-07",
+      "portfolio_value": 528248.83,
+      "cash": 14533.03,
+      "n_positions": 20,
+      "entries_today": 0,
+      "exits_today": 0,
+      "total_return_pct": 5.65,
+      "circuit_breaker": "CLEAR",
+      "regime": "TRENDING"
     }
   ],
   "peak_value": 530487.8976484444,

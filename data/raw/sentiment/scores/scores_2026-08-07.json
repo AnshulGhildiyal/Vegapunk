@@ -1,0 +1,522 @@
+{
+  "RELIANCE": {
+    "score": -0.05,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Indian shares extend losses as investors book profits in thin year-end trade; Reliance drags "
+  },
+  "TCS": {
+    "score": -0.0329,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Copy of Newspaper Publication"
+  },
+  "INFY": {
+    "score": -0.0505,
+    "reasoning": "Based on 3 headlines",
+    "key_signal": "[NSE] Updates"
+  },
+  "ICICIBANK": {
+    "score": -0.1021,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Bank Nifty extends losses, down nearly 500 points in afternoon; ICICI Bank, HDFC Bank stocks "
+  },
+  "HINDUNILVR": {
+    "score": -0.0282,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates"
+  },
+  "ITC": {
+    "score": -0.0282,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates"
+  },
+  "SBIN": {
+    "score": 0.0891,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] State Bank of India (NSE:SBIN) jumps 4.2% this week, though earnings growth is still tracking"
+  },
+  "BHARTIARTL": {
+    "score": -0.147,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NSE] Change in Auditors"
+  },
+  "LT": {
+    "score": -0.0582,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] L&T ESOP Allotment; Shares Fall 1.14% to \u20b94,053 - hdfcsky.com"
+  },
+  "AXISBANK": {
+    "score": -0.02,
+    "reasoning": "Based on 6 headlines",
+    "key_signal": "[NSE] General Updates"
+  },
+  "ASIANPAINT": {
+    "score": -0.0282,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates"
+  },
+  "TITAN": {
+    "score": -0.0349,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NSE] Appointment"
+  },
+  "BAJFINANCE": {
+    "score": -0.0282,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates"
+  },
+  "WIPRO": {
+    "score": -0.1723,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Infosys, Coforge, Wipro to TCS: IT stocks rally amid weak trends in Indian stock market today"
+  },
+  "NESTLEIND": {
+    "score": 0.125,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Nestl\u00e9 India's (NSE:NESTLEIND) Earnings Seem To Be Promising - simplywall.st"
+  },
+  "ONGC": {
+    "score": 0.0339,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] ONGC, Oil India fall up to 2% as Brent crude drops below $90 on Middle East peace hopes - Mon"
+  },
+  "NTPC": {
+    "score": 0.01,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Most Traded Stocks Today: IFCI, NTPC Green, HFCL, YES Bank Among Top Active Stocks on NSE - S"
+  },
+  "POWERGRID": {
+    "score": 0.0289,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Power Grid Corporation of India's (NSE:POWERGRID) Earnings Offer More Than Meets The Eye - si"
+  },
+  "TECHM": {
+    "score": -0.0282,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates"
+  },
+  "SUNPHARMA": {
+    "score": -0.027,
+    "reasoning": "Based on 3 headlines",
+    "key_signal": "[NSE] General Updates"
+  },
+  "HCLTECH": {
+    "score": -0.0563,
+    "reasoning": "Based on 3 headlines",
+    "key_signal": "[NSE] Updates"
+  },
+  "TATASTEEL": {
+    "score": -0.0513,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Tata Steel, Hindustan Copper, HZL: Metal stocks crack on Thursday, January 8; NIFTY METAL ind"
+  },
+  "ADANIENT": {
+    "score": -0.04,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Acquisition"
+  },
+  "ADANIPORTS": {
+    "score": -0.0388,
+    "reasoning": "Based on 3 headlines",
+    "key_signal": "[NSE] Monthly Business Updates"
+  },
+  "BAJAJFINSV": {
+    "score": 0.0246,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Stock Market Open, June 18, 2026: Sensex Slips 50 points, Nifty Flat at Open as Iran Ceasefir"
+  },
+  "CIPLA": {
+    "score": -0.035,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] General Updates"
+  },
+  "GRASIM": {
+    "score": -0.124,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] India shares lower at close of trade; Nifty 50 down 0.27% - Investing.com India"
+  },
+  "HINDALCO": {
+    "score": -0.0787,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NSE] Change in Management"
+  },
+  "INDUSINDBK": {
+    "score": -0.0549,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NSE] Change in Director(s)"
+  },
+  "JSWSTEEL": {
+    "score": -0.0282,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates"
+  },
+  "M&M": {
+    "score": 0.0393,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Those who invested in Mahindra & Mahindra (NSE:M&M) five years ago are up 321% - simplywall.s"
+  },
+  "COALINDIA": {
+    "score": 0.0064,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Coal India shares jump 4% after positive offtake performance boosts market sentiment; stock u"
+  },
+  "BPCL": {
+    "score": -0.3143,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] BPCL, Indian Oil, Asian Paints, JK Tyre: Oil-linked stocks slide as crude prices hover around"
+  },
+  "TATACONSUM": {
+    "score": 0.1507,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Tata Consumer Products shares rose 7.8% after healthy Q4 results; here's what experts predict"
+  },
+  "HDFCLIFE": {
+    "score": -0.0282,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates"
+  },
+  "UPL": {
+    "score": -0.1299,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NSE] Change in Management"
+  },
+  "PIDILITIND": {
+    "score": -0.0399,
+    "reasoning": "Based on 5 headlines",
+    "key_signal": "[NSE] Press Release"
+  },
+  "HAVELLS": {
+    "score": -0.3399,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Change in Management"
+  },
+  "BERGEPAINT": {
+    "score": -0.013,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Is Berger Paints India Limited's (NSE:BERGEPAINT) Stock's Recent Performance A Reflection Of "
+  },
+  "MARICO": {
+    "score": -0.0421,
+    "reasoning": "Based on 5 headlines",
+    "key_signal": "[NSE] Updates"
+  },
+  "DABUR": {
+    "score": -0.1544,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NSE] Change in Director(s)"
+  },
+  "GODREJCP": {
+    "score": -0.0991,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NSE] Resignation of Director/KMP/SMP"
+  },
+  "TORNTPHARM": {
+    "score": -0.0339,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Copy of Newspaper Publication"
+  },
+  "LUPIN": {
+    "score": 0.0298,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Nifty Pharma hits 52-wk high; Wockhardt up 15%, Laurus, Lupin at new peaks - business-standar"
+  },
+  "BIOCON": {
+    "score": -0.1262,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NSE] Change in Auditors"
+  },
+  "AUROPHARMA": {
+    "score": -0.0499,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Aurobindo Pharma, Biocon, Glenmark shares fall over 5%; here is why pharma stocks are falling"
+  },
+  "GLENMARK": {
+    "score": -0.083,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Aurobindo Pharma, Biocon, Glenmark shares fall over 5%; here is why pharma stocks are falling"
+  },
+  "LALPATHLAB": {
+    "score": -0.0065,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] ESOP/ESOS/ESPS"
+  },
+  "APOLLOTYRE": {
+    "score": -0.1525,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NSE] Change in Management"
+  },
+  "CEATLTD": {
+    "score": 0.0876,
+    "reasoning": "Based on 9 headlines",
+    "key_signal": "[NEWS] BSE Sensex and NSE Nifty 50 open higher; CEAT, YES Bank, HAL shares in focus on Monday - Fort"
+  },
+  "HDFCAMC": {
+    "score": -0.4304,
+    "reasoning": "Based on 3 headlines",
+    "key_signal": "[NSE] Change in Management"
+  },
+  "ICICIGI": {
+    "score": -0.1026,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] ICICI Lombard shares crash 13% as brokerages flag 'significant' fall in Q1 PAT - Moneycontrol"
+  },
+  "ICICIPRULI": {
+    "score": -0.1251,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] ICICI Pru Life shares slip 3% despite healthy Q2 show; buy, sell or hold? - business-standard"
+  },
+  "SBICARD": {
+    "score": -0.0391,
+    "reasoning": "Based on 3 headlines",
+    "key_signal": "[NSE] Shareholders meeting"
+  },
+  "CHOLAFIN": {
+    "score": -0.0282,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates"
+  },
+  "M&MFIN": {
+    "score": 0.1119,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] M&M Financial Allots \u20b9875 Crore NCDs; Shares Slip 2.7% - hdfcsky.com"
+  },
+  "LICHSGFIN": {
+    "score": -0.051,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Updates"
+  },
+  "RECLTD": {
+    "score": -0.591,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Change in Management"
+  },
+  "PFC": {
+    "score": 0.1861,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Reliance Industries - Positive Breakout: PFC, Eternal among 9 stocks that rose above their200"
+  },
+  "IRFC": {
+    "score": -0.0282,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates"
+  },
+  "HUDCO": {
+    "score": -0.0282,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates"
+  },
+  "MUTHOOTFIN": {
+    "score": -0.1247,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Muthoot Finance Explains Dividend TDS to Shareholders; Shares Down 0.53% - hdfcsky.com"
+  },
+  "SHRIRAMFIN": {
+    "score": -0.0265,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Shriram Finance Slides Despite Q4 Beat; Investor Expectations Hurt - hdfcsky.com"
+  },
+  "INDIAMART": {
+    "score": -0.031,
+    "reasoning": "Based on 7 headlines",
+    "key_signal": "[NSE] Acquisition"
+  },
+  "NAUKRI": {
+    "score": 0.1165,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Info Edge Q2FY26 Billings Up 12% YoY to \u20b9729 Cr; Stock Rises 1.65% - hdfcsky.com"
+  },
+  "POLICYBZR": {
+    "score": -0.005,
+    "reasoning": "Based on 9 headlines",
+    "key_signal": "[NEWS] PB Fintech Share Price Surges After Scrapping Planned QIP Meet - hdfcsky.com"
+  },
+  "NYKAA": {
+    "score": 0.0353,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Nykaa hits 52-week high on strong Q4, pares gains later; brokerages hike TP - business-standa"
+  },
+  "DELHIVERY": {
+    "score": -0.0313,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Delhivery Launches AI Mapping Platform for Businesses; Shares Slip 0.35% - hdfcsky.com"
+  },
+  "IRCTC": {
+    "score": -0.0282,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates"
+  },
+  "CONCOR": {
+    "score": -0.0282,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates"
+  },
+  "ADANIGREEN": {
+    "score": 0.1274,
+    "reasoning": "Based on 9 headlines",
+    "key_signal": "[NEWS] Adani Enterprises, Adani Ports, Adani Green: Adani Group stocks skyrocket on Feb 3 following "
+  },
+  "TORNTPOWER": {
+    "score": -0.0359,
+    "reasoning": "Based on 7 headlines",
+    "key_signal": "[NSE] Press Release"
+  },
+  "CESC": {
+    "score": -0.0945,
+    "reasoning": "Based on 3 headlines",
+    "key_signal": "[NSE] Bagging/Receiving of orders/contracts"
+  },
+  "JSWENERGY": {
+    "score": -0.0855,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] JSW Energy Sells JSW Steel Stake; Shares Slip 1.12% - hdfcsky.com"
+  },
+  "NHPC": {
+    "score": -0.1487,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] NHPC (NSE:NHPC) Has A Somewhat Strained Balance Sheet - simplywall.st"
+  },
+  "SJVN": {
+    "score": -0.0353,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] SJVN Share Price Today Down 7% - Equitymaster"
+  },
+  "OBEROIRLTY": {
+    "score": -0.0352,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Appointment"
+  },
+  "DLF": {
+    "score": -0.0723,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NSE] Change in Management"
+  },
+  "GODREJPROP": {
+    "score": -0.0563,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NSE] Amalgamation/Merger"
+  },
+  "PRESTIGE": {
+    "score": -0.0286,
+    "reasoning": "Based on 9 headlines",
+    "key_signal": "[NEWS] IT sell-off impact: Prestige Estates, other real estate shares decline up to 6%, realty index"
+  },
+  "PHOENIXLTD": {
+    "score": -0.0282,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates"
+  },
+  "ZYDUSLIFE": {
+    "score": -0.0361,
+    "reasoning": "Based on 4 headlines",
+    "key_signal": "[NSE] Press Release"
+  },
+  "GLAXO": {
+    "score": -0.1796,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NSE] Change in Management"
+  },
+  "GRANULES": {
+    "score": -0.0446,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Shareholders meeting"
+  },
+  "TATACHEM": {
+    "score": -0.0282,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates"
+  },
+  "DEEPAKNTR": {
+    "score": -0.0752,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NSE] Change in Management"
+  },
+  "GNFC": {
+    "score": -0.0346,
+    "reasoning": "Based on 5 headlines",
+    "key_signal": "[NSE] Copy of Newspaper Publication"
+  },
+  "PETRONET": {
+    "score": -0.035,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] General Updates"
+  },
+  "GAIL": {
+    "score": -0.0316,
+    "reasoning": "Based on 3 headlines",
+    "key_signal": "[NSE] Copy of Newspaper Publication"
+  },
+  "IOC": {
+    "score": -0.0583,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] IOC, BPCL, HPCL Shares Drop 3% After Doubts Over US-Iran Talks As Vance Postpones Switzerland"
+  },
+  "VEDL": {
+    "score": 0.0143,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Vedanta Shares Slip After ED Searches Ahead of Demerger - hdfcsky.com"
+  },
+  "HINDZINC": {
+    "score": -0.0852,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Vedanta, NALCO, Hind Zinc: Metals stocks dip up to 3%; here's why - business-standard.com"
+  },
+  "NATIONALUM": {
+    "score": 0.1086,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] National Aluminium Company Limited (NSE:NATIONALUM) Stock Catapults 27% Though Its Price And "
+  },
+  "MGL": {
+    "score": -0.0362,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Buzzing Stocks: Aditya Birla Lifestyle, MGL decline after Q4 results; Lenskart Solutions slip"
+  },
+  "WHIRLPOOL": {
+    "score": -0.0102,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Why Whirlpool of India Share Price is Falling - Equitymaster"
+  },
+  "DMART": {
+    "score": -0.0435,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Updates"
+  },
+  "TRENT": {
+    "score": -0.1155,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NSE] Change in Auditors"
+  },
+  "BATAINDIA": {
+    "score": -0.0282,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates"
+  },
+  "MANYAVAR": {
+    "score": -0.0282,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates"
+  },
+  "CANFINHOME": {
+    "score": -0.0035,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] With EPS Growth And More, Can Fin Homes (NSE:CANFINHOME) Makes An Interesting Case - simplywa"
+  },
+  "AAVAS": {
+    "score": -0.0282,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates"
+  },
+  "FORTIS": {
+    "score": -0.128,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Should Weakness in Fortis Healthcare Limited's (NSE:FORTIS) Stock Be Seen As A Sign That Mark"
+  },
+  "NH": {
+    "score": -0.0429,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Narayana Hrudayalaya Limited's (NSE:NH) Share Price Could Signal Some Risk - simplywall.st"
+  },
+  "MFSL": {
+    "score": 0.0366,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Those who invested in Max Financial Services (NSE:MFSL) five years ago are up 152% - simplywa"
+  }
+}
