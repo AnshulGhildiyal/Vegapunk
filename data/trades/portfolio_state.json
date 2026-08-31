@@ -1,70 +1,7 @@
 {
-  "cash": 14533.03102577147,
+  "cash": 87755.05299759941,
   "initial_capital": 500000,
   "positions": {
-    "SBICARD": {
-      "shares": 39,
-      "entry_price": 662.6500244140625,
-      "entry_date": "2026-08-05",
-      "direction": "LONG",
-      "win_prob": 0.6626
-    },
-    "SIEMENS": {
-      "shares": 6,
-      "entry_price": 4018.800048828125,
-      "entry_date": "2026-08-05",
-      "direction": "LONG",
-      "win_prob": 0.6478
-    },
-    "BALKRISIND": {
-      "shares": 10,
-      "entry_price": 2526.10009765625,
-      "entry_date": "2026-08-05",
-      "direction": "LONG",
-      "win_prob": 0.6304
-    },
-    "MUTHOOTFIN": {
-      "shares": 9,
-      "entry_price": 2912.0,
-      "entry_date": "2026-08-05",
-      "direction": "LONG",
-      "win_prob": 0.6206
-    },
-    "HDFCLIFE": {
-      "shares": 48,
-      "entry_price": 542.7000122070312,
-      "entry_date": "2026-08-05",
-      "direction": "LONG",
-      "win_prob": 0.6151
-    },
-    "GLAXO": {
-      "shares": 10,
-      "entry_price": 2618.800048828125,
-      "entry_date": "2026-08-05",
-      "direction": "LONG",
-      "win_prob": 0.6082
-    },
-    "NYKAA": {
-      "shares": 80,
-      "entry_price": 330.54998779296875,
-      "entry_date": "2026-08-05",
-      "direction": "LONG",
-      "win_prob": 0.6034
-    },
-    "M&MFIN": {
-      "shares": 66,
-      "entry_price": 398.0,
-      "entry_date": "2026-08-05",
-      "direction": "LONG",
-      "win_prob": 0.5994
-    },
-    "INDIAMART": {
-      "shares": 14,
-      "entry_price": 1777.4000244140625,
-      "entry_date": "2026-08-05",
-      "direction": "LONG",
-      "win_prob": 0.5898
-    },
     "AAVAS": {
       "shares": 19,
       "entry_price": 1378.5999755859375,
@@ -72,75 +9,117 @@
       "direction": "LONG",
       "win_prob": 0.5887
     },
-    "CONCOR": {
-      "shares": 50,
-      "entry_price": 519.4500122070312,
-      "entry_date": "2026-08-05",
+    "ADANIENT": {
+      "shares": 9,
+      "entry_price": 2859.10009765625,
+      "entry_date": "2026-08-31",
       "direction": "LONG",
-      "win_prob": 0.5867
+      "win_prob": 0.8554
     },
-    "GRANULES": {
-      "shares": 31,
-      "entry_price": 840.1500244140625,
-      "entry_date": "2026-08-05",
+    "JSWENERGY": {
+      "shares": 49,
+      "entry_price": 520.4000244140625,
+      "entry_date": "2026-08-31",
       "direction": "LONG",
-      "win_prob": 0.5833
+      "win_prob": 0.8116
     },
-    "ADANIPORTS": {
-      "shares": 15,
-      "entry_price": 1699.4000244140625,
-      "entry_date": "2026-08-05",
+    "DABUR": {
+      "shares": 67,
+      "entry_price": 381.0,
+      "entry_date": "2026-08-31",
       "direction": "LONG",
-      "win_prob": 0.5765
+      "win_prob": 0.7869
     },
-    "GODREJPROP": {
-      "shares": 12,
-      "entry_price": 2118.300048828125,
-      "entry_date": "2026-08-05",
+    "DMART": {
+      "shares": 6,
+      "entry_price": 3900.0,
+      "entry_date": "2026-08-31",
       "direction": "LONG",
-      "win_prob": 0.5762
+      "win_prob": 0.7717
     },
-    "THYROCARE": {
-      "shares": 43,
-      "entry_price": 607.0,
-      "entry_date": "2026-08-05",
+    "VOLTAS": {
+      "shares": 21,
+      "entry_price": 1194.4000244140625,
+      "entry_date": "2026-08-31",
       "direction": "LONG",
-      "win_prob": 0.5761
+      "win_prob": 0.7694
+    },
+    "COROMANDEL": {
+      "shares": 13,
+      "entry_price": 1905.9000244140625,
+      "entry_date": "2026-08-31",
+      "direction": "LONG",
+      "win_prob": 0.7688
+    },
+    "NTPC": {
+      "shares": 78,
+      "entry_price": 327.3999938964844,
+      "entry_date": "2026-08-31",
+      "direction": "LONG",
+      "win_prob": 0.766
+    },
+    "M&M": {
+      "shares": 7,
+      "entry_price": 3282.0,
+      "entry_date": "2026-08-31",
+      "direction": "LONG",
+      "win_prob": 0.7505
+    },
+    "RECLTD": {
+      "shares": 79,
+      "entry_price": 323.29998779296875,
+      "entry_date": "2026-08-31",
+      "direction": "LONG",
+      "win_prob": 0.743
+    },
+    "SOBHA": {
+      "shares": 20,
+      "entry_price": 1255.9000244140625,
+      "entry_date": "2026-08-31",
+      "direction": "LONG",
+      "win_prob": 0.7364
+    },
+    "HINDUNILVR": {
+      "shares": 13,
+      "entry_price": 1967.4000244140625,
+      "entry_date": "2026-08-31",
+      "direction": "LONG",
+      "win_prob": 0.7289
+    },
+    "IRFC": {
+      "shares": 310,
+      "entry_price": 83.33999633789062,
+      "entry_date": "2026-08-31",
+      "direction": "LONG",
+      "win_prob": 0.7277
+    },
+    "RELIANCE": {
+      "shares": 20,
+      "entry_price": 1277.0,
+      "entry_date": "2026-08-31",
+      "direction": "LONG",
+      "win_prob": 0.7216
+    },
+    "HUDCO": {
+      "shares": 142,
+      "entry_price": 182.0500030517578,
+      "entry_date": "2026-08-31",
+      "direction": "LONG",
+      "win_prob": 0.7127
     },
     "HCLTECH": {
       "shares": 19,
-      "entry_price": 1359.9000244140625,
-      "entry_date": "2026-08-05",
+      "entry_price": 1312.199951171875,
+      "entry_date": "2026-08-31",
       "direction": "LONG",
-      "win_prob": 0.5741
+      "win_prob": 0.7114
     },
-    "TORNTPOWER": {
-      "shares": 19,
-      "entry_price": 1342.5999755859375,
-      "entry_date": "2026-08-05",
+    "MARICO": {
+      "shares": 31,
+      "entry_price": 820.0,
+      "entry_date": "2026-08-31",
       "direction": "LONG",
-      "win_prob": 0.5734
-    },
-    "NH": {
-      "shares": 13,
-      "entry_price": 1911.199951171875,
-      "entry_date": "2026-08-05",
-      "direction": "LONG",
-      "win_prob": 0.5728
-    },
-    "BAJFINANCE": {
-      "shares": 22,
-      "entry_price": 1160.5999755859375,
-      "entry_date": "2026-08-05",
-      "direction": "LONG",
-      "win_prob": 0.5721
-    },
-    "ICICIGI": {
-      "shares": 15,
-      "entry_price": 1700.5999755859375,
-      "entry_date": "2026-08-05",
-      "direction": "LONG",
-      "win_prob": 0.5691
+      "win_prob": 0.71
     }
   },
   "trade_log": [
@@ -3883,6 +3862,445 @@
       "costs": 46.16,
       "win_prob": 0.5691,
       "regime": "TRENDING"
+    },
+    {
+      "date": "2026-08-31",
+      "symbol": "SBICARD",
+      "direction": "LONG",
+      "entry_price": 662.6500244140625,
+      "exit_price": 644.75,
+      "shares": 39,
+      "pnl": -765.32,
+      "pnl_pct": -2.701,
+      "exit_reason": "max_hold_period",
+      "days_held": 26,
+      "costs": 67.21
+    },
+    {
+      "date": "2026-08-31",
+      "symbol": "SIEMENS",
+      "direction": "LONG",
+      "entry_price": 4018.800048828125,
+      "exit_price": 4030.0,
+      "shares": 6,
+      "pnl": 1.66,
+      "pnl_pct": 0.279,
+      "exit_reason": "max_hold_period",
+      "days_held": 26,
+      "costs": 65.54
+    },
+    {
+      "date": "2026-08-31",
+      "symbol": "BALKRISIND",
+      "direction": "LONG",
+      "entry_price": 2526.10009765625,
+      "exit_price": 2279.199951171875,
+      "shares": 10,
+      "pnl": -2532.13,
+      "pnl_pct": -9.774,
+      "exit_reason": "stop_loss",
+      "days_held": 26,
+      "costs": 63.13
+    },
+    {
+      "date": "2026-08-31",
+      "symbol": "MUTHOOTFIN",
+      "direction": "LONG",
+      "entry_price": 2912.0,
+      "exit_price": 2978.10009765625,
+      "shares": 9,
+      "pnl": 524.81,
+      "pnl_pct": 2.27,
+      "exit_reason": "max_hold_period",
+      "days_held": 26,
+      "costs": 70.09
+    },
+    {
+      "date": "2026-08-31",
+      "symbol": "HDFCLIFE",
+      "direction": "LONG",
+      "entry_price": 542.7000122070312,
+      "exit_price": 543.3499755859375,
+      "shares": 48,
+      "pnl": -37.64,
+      "pnl_pct": 0.12,
+      "exit_reason": "max_hold_period",
+      "days_held": 26,
+      "costs": 68.84
+    },
+    {
+      "date": "2026-08-31",
+      "symbol": "GLAXO",
+      "direction": "LONG",
+      "entry_price": 2618.800048828125,
+      "exit_price": 3050.10009765625,
+      "shares": 10,
+      "pnl": 4236.5,
+      "pnl_pct": 16.469,
+      "exit_reason": "max_hold_period",
+      "days_held": 26,
+      "costs": 76.5
+    },
+    {
+      "date": "2026-08-31",
+      "symbol": "NYKAA",
+      "direction": "LONG",
+      "entry_price": 330.54998779296875,
+      "exit_price": 349.54998779296875,
+      "shares": 80,
+      "pnl": 1447.9,
+      "pnl_pct": 5.748,
+      "exit_reason": "max_hold_period",
+      "days_held": 26,
+      "costs": 72.1
+    },
+    {
+      "date": "2026-08-31",
+      "symbol": "M&MFIN",
+      "direction": "LONG",
+      "entry_price": 398.0,
+      "exit_price": 373.0,
+      "shares": 66,
+      "pnl": -1716.3,
+      "pnl_pct": -6.281,
+      "exit_reason": "stop_loss",
+      "days_held": 26,
+      "costs": 66.3
+    },
+    {
+      "date": "2026-08-31",
+      "symbol": "INDIAMART",
+      "direction": "LONG",
+      "entry_price": 1777.4000244140625,
+      "exit_price": 1755.4000244140625,
+      "shares": 14,
+      "pnl": -374.23,
+      "pnl_pct": -1.238,
+      "exit_reason": "max_hold_period",
+      "days_held": 26,
+      "costs": 66.23
+    },
+    {
+      "date": "2026-08-31",
+      "symbol": "CONCOR",
+      "direction": "LONG",
+      "entry_price": 519.4500122070312,
+      "exit_price": 511.8999938964844,
+      "shares": 50,
+      "pnl": -445.5,
+      "pnl_pct": -1.453,
+      "exit_reason": "max_hold_period",
+      "days_held": 26,
+      "costs": 67.99
+    },
+    {
+      "date": "2026-08-31",
+      "symbol": "GRANULES",
+      "direction": "LONG",
+      "entry_price": 840.1500244140625,
+      "exit_price": 828.5,
+      "shares": 31,
+      "pnl": -429.3,
+      "pnl_pct": -1.387,
+      "exit_reason": "max_hold_period",
+      "days_held": 26,
+      "costs": 68.15
+    },
+    {
+      "date": "2026-08-31",
+      "symbol": "ADANIPORTS",
+      "direction": "LONG",
+      "entry_price": 1699.4000244140625,
+      "exit_price": 1593.0999755859375,
+      "shares": 15,
+      "pnl": -1659.55,
+      "pnl_pct": -6.255,
+      "exit_reason": "stop_loss",
+      "days_held": 26,
+      "costs": 65.05
+    },
+    {
+      "date": "2026-08-31",
+      "symbol": "GODREJPROP",
+      "direction": "LONG",
+      "entry_price": 2118.300048828125,
+      "exit_price": 2014.699951171875,
+      "shares": 12,
+      "pnl": -1308.74,
+      "pnl_pct": -4.891,
+      "exit_reason": "stop_loss",
+      "days_held": 26,
+      "costs": 65.53
+    },
+    {
+      "date": "2026-08-31",
+      "symbol": "THYROCARE",
+      "direction": "LONG",
+      "entry_price": 607.0,
+      "exit_price": 604.5,
+      "shares": 43,
+      "pnl": -176.19,
+      "pnl_pct": -0.412,
+      "exit_reason": "max_hold_period",
+      "days_held": 26,
+      "costs": 68.69
+    },
+    {
+      "date": "2026-08-31",
+      "symbol": "HCLTECH",
+      "direction": "LONG",
+      "entry_price": 1359.9000244140625,
+      "exit_price": 1312.199951171875,
+      "shares": 19,
+      "pnl": -973.15,
+      "pnl_pct": -3.508,
+      "exit_reason": "max_hold_period",
+      "days_held": 26,
+      "costs": 66.84
+    },
+    {
+      "date": "2026-08-31",
+      "symbol": "TORNTPOWER",
+      "direction": "LONG",
+      "entry_price": 1342.5999755859375,
+      "exit_price": 1215.0999755859375,
+      "shares": 19,
+      "pnl": -2486.14,
+      "pnl_pct": -9.496,
+      "exit_reason": "stop_loss",
+      "days_held": 26,
+      "costs": 63.64
+    },
+    {
+      "date": "2026-08-31",
+      "symbol": "NH",
+      "direction": "LONG",
+      "entry_price": 1911.199951171875,
+      "exit_price": 1907.199951171875,
+      "shares": 13,
+      "pnl": -118.6,
+      "pnl_pct": -0.209,
+      "exit_reason": "max_hold_period",
+      "days_held": 26,
+      "costs": 66.6
+    },
+    {
+      "date": "2026-08-31",
+      "symbol": "BAJFINANCE",
+      "direction": "LONG",
+      "entry_price": 1160.5999755859375,
+      "exit_price": 1057.0,
+      "shares": 22,
+      "pnl": -2343.13,
+      "pnl_pct": -8.926,
+      "exit_reason": "stop_loss",
+      "days_held": 26,
+      "costs": 63.93
+    },
+    {
+      "date": "2026-08-31",
+      "symbol": "ICICIGI",
+      "direction": "LONG",
+      "entry_price": 1700.5999755859375,
+      "exit_price": 1566.9000244140625,
+      "shares": 15,
+      "pnl": -2069.87,
+      "pnl_pct": -7.862,
+      "exit_reason": "stop_loss",
+      "days_held": 26,
+      "costs": 64.37
+    },
+    {
+      "date": "2026-08-31",
+      "symbol": "ADANIENT",
+      "direction": "LONG",
+      "entry_price": 2859.10009765625,
+      "shares": 9,
+      "position_value": 25731.9,
+      "pct_of_capital": 4.98,
+      "costs": 46.36,
+      "win_prob": 0.8554,
+      "regime": "TRENDING"
+    },
+    {
+      "date": "2026-08-31",
+      "symbol": "JSWENERGY",
+      "direction": "LONG",
+      "entry_price": 520.4000244140625,
+      "shares": 49,
+      "position_value": 25499.6,
+      "pct_of_capital": 4.93,
+      "costs": 46.15,
+      "win_prob": 0.8116,
+      "regime": "TRENDING"
+    },
+    {
+      "date": "2026-08-31",
+      "symbol": "DABUR",
+      "direction": "LONG",
+      "entry_price": 381.0,
+      "shares": 67,
+      "position_value": 25527.0,
+      "pct_of_capital": 4.94,
+      "costs": 46.18,
+      "win_prob": 0.7869,
+      "regime": "TRENDING"
+    },
+    {
+      "date": "2026-08-31",
+      "symbol": "DMART",
+      "direction": "LONG",
+      "entry_price": 3900.0,
+      "shares": 6,
+      "position_value": 23400.0,
+      "pct_of_capital": 4.53,
+      "costs": 44.3,
+      "win_prob": 0.7717,
+      "regime": "TRENDING"
+    },
+    {
+      "date": "2026-08-31",
+      "symbol": "VOLTAS",
+      "direction": "LONG",
+      "entry_price": 1194.4000244140625,
+      "shares": 21,
+      "position_value": 25082.4,
+      "pct_of_capital": 4.85,
+      "costs": 45.79,
+      "win_prob": 0.7694,
+      "regime": "TRENDING"
+    },
+    {
+      "date": "2026-08-31",
+      "symbol": "COROMANDEL",
+      "direction": "LONG",
+      "entry_price": 1905.9000244140625,
+      "shares": 13,
+      "position_value": 24776.7,
+      "pct_of_capital": 4.79,
+      "costs": 45.51,
+      "win_prob": 0.7688,
+      "regime": "TRENDING"
+    },
+    {
+      "date": "2026-08-31",
+      "symbol": "NTPC",
+      "direction": "LONG",
+      "entry_price": 327.3999938964844,
+      "shares": 78,
+      "position_value": 25537.2,
+      "pct_of_capital": 4.94,
+      "costs": 46.19,
+      "win_prob": 0.766,
+      "regime": "TRENDING"
+    },
+    {
+      "date": "2026-08-31",
+      "symbol": "M&M",
+      "direction": "LONG",
+      "entry_price": 3282.0,
+      "shares": 7,
+      "position_value": 22974.0,
+      "pct_of_capital": 4.44,
+      "costs": 43.92,
+      "win_prob": 0.7505,
+      "regime": "TRENDING"
+    },
+    {
+      "date": "2026-08-31",
+      "symbol": "RECLTD",
+      "direction": "LONG",
+      "entry_price": 323.29998779296875,
+      "shares": 79,
+      "position_value": 25540.7,
+      "pct_of_capital": 4.94,
+      "costs": 46.19,
+      "win_prob": 0.743,
+      "regime": "TRENDING"
+    },
+    {
+      "date": "2026-08-31",
+      "symbol": "SOBHA",
+      "direction": "LONG",
+      "entry_price": 1255.9000244140625,
+      "shares": 20,
+      "position_value": 25118.0,
+      "pct_of_capital": 4.86,
+      "costs": 45.82,
+      "win_prob": 0.7364,
+      "regime": "TRENDING"
+    },
+    {
+      "date": "2026-08-31",
+      "symbol": "HINDUNILVR",
+      "direction": "LONG",
+      "entry_price": 1967.4000244140625,
+      "shares": 13,
+      "position_value": 25576.2,
+      "pct_of_capital": 4.95,
+      "costs": 46.22,
+      "win_prob": 0.7289,
+      "regime": "TRENDING"
+    },
+    {
+      "date": "2026-08-31",
+      "symbol": "IRFC",
+      "direction": "LONG",
+      "entry_price": 83.33999633789062,
+      "shares": 310,
+      "position_value": 25835.4,
+      "pct_of_capital": 5.0,
+      "costs": 46.45,
+      "win_prob": 0.7277,
+      "regime": "TRENDING"
+    },
+    {
+      "date": "2026-08-31",
+      "symbol": "RELIANCE",
+      "direction": "LONG",
+      "entry_price": 1277.0,
+      "shares": 20,
+      "position_value": 25540.0,
+      "pct_of_capital": 4.94,
+      "costs": 46.19,
+      "win_prob": 0.7216,
+      "regime": "TRENDING"
+    },
+    {
+      "date": "2026-08-31",
+      "symbol": "HUDCO",
+      "direction": "LONG",
+      "entry_price": 182.0500030517578,
+      "shares": 142,
+      "position_value": 25851.1,
+      "pct_of_capital": 5.0,
+      "costs": 46.47,
+      "win_prob": 0.7127,
+      "regime": "TRENDING"
+    },
+    {
+      "date": "2026-08-31",
+      "symbol": "HCLTECH",
+      "direction": "LONG",
+      "entry_price": 1312.199951171875,
+      "shares": 19,
+      "position_value": 24931.8,
+      "pct_of_capital": 4.82,
+      "costs": 45.65,
+      "win_prob": 0.7114,
+      "regime": "TRENDING"
+    },
+    {
+      "date": "2026-08-31",
+      "symbol": "MARICO",
+      "direction": "LONG",
+      "entry_price": 820.0,
+      "shares": 31,
+      "position_value": 25420.0,
+      "pct_of_capital": 4.92,
+      "costs": 46.08,
+      "win_prob": 0.71,
+      "regime": "TRENDING"
     }
   ],
   "daily_log": [
@@ -4325,11 +4743,28 @@
       "total_return_pct": 5.65,
       "circuit_breaker": "CLEAR",
       "regime": "TRENDING"
+    },
+    {
+      "date": "2026-08-31",
+      "portfolio_value": 516290.45,
+      "cash": 87755.05,
+      "n_positions": 17,
+      "entries_today": 16,
+      "exits_today": 19,
+      "total_return_pct": 3.258,
+      "circuit_breaker": "LEVEL1",
+      "regime": "TRENDING"
     }
   ],
   "peak_value": 530487.8976484444,
-  "circuit_breaker": "CLEAR",
+  "circuit_breaker": "LEVEL1",
   "cooldown_symbols": {
-    "HDFCAMC": "2026-08-10"
+    "BALKRISIND": "2026-09-05",
+    "M&MFIN": "2026-09-05",
+    "ADANIPORTS": "2026-09-05",
+    "GODREJPROP": "2026-09-05",
+    "TORNTPOWER": "2026-09-05",
+    "BAJFINANCE": "2026-09-05",
+    "ICICIGI": "2026-09-05"
   }
 }

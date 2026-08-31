@@ -16,13 +16,13 @@
 
 | Metric | Value |
 |--------|-------|
-| Portfolio | ₹5,28,249 |
-| Return | +5.65% (started May 4, 2026) |
-| Open Positions | 19 |
-| Regime | TRENDING (conf: 1.00) |
+| Portfolio | ₹5,16,290 |
+| Return | +3.26% (started May 4, 2026) |
+| Open Positions | 17 |
+| Regime | TRENDING (conf: 0.98) |
 | Directional Accuracy (10d) | 64.47% |
-| Max-Hold Win Rate | 67% |
-| Last Updated | 07-08-2026 |
+| Max-Hold Win Rate | 63% |
+| Last Updated | 31-08-2026 |
 
 
 ---

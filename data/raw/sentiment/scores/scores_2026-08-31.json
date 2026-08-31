@@ -1,0 +1,317 @@
+{
+  "RELIANCE": {
+    "score": -0.0563,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Updates"
+  },
+  "HDFCBANK": {
+    "score": -0.2064,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] HDFC Bank shares drop 2% on report of probe into Rs 45-crore interest payments - India Today"
+  },
+  "INFY": {
+    "score": -0.0386,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Copy of Newspaper Publication"
+  },
+  "ICICIBANK": {
+    "score": 0.0267,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] ICICI Bank Falls 2.26% After USD 800M GMTN Redemption - HDFC Sky"
+  },
+  "SBIN": {
+    "score": -0.0282,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates"
+  },
+  "BAJFINANCE": {
+    "score": -0.0249,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Allotment of Securities"
+  },
+  "WIPRO": {
+    "score": -0.05,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Updates"
+  },
+  "NESTLEIND": {
+    "score": -0.0542,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Acquisition"
+  },
+  "NTPC": {
+    "score": 0.0512,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] 3 Fundamentally Strong Power Generation Stocks in India (2026) - Univest"
+  },
+  "POWERGRID": {
+    "score": -0.0542,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Acquisition"
+  },
+  "TECHM": {
+    "score": -0.0282,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates"
+  },
+  "HCLTECH": {
+    "score": -0.183,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] IT stocks drag Nifty despite firm broader market; Infosys, TCS, HCL Tech fall as Fed signals "
+  },
+  "TATASTEEL": {
+    "score": -0.2225,
+    "reasoning": "Based on 3 headlines",
+    "key_signal": "[NSE] Change in Management"
+  },
+  "ADANIENT": {
+    "score": -0.0542,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Acquisition"
+  },
+  "CIPLA": {
+    "score": 0.0073,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] 3 Fundamentally Strong Pharmaceutical Stocks in India (2026) - Univest"
+  },
+  "GRASIM": {
+    "score": -0.0319,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] General Updates"
+  },
+  "HINDALCO": {
+    "score": -0.0447,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Press Release"
+  },
+  "INDUSINDBK": {
+    "score": -0.1405,
+    "reasoning": "Based on 4 headlines",
+    "key_signal": "[NSE] Change in Director(s)"
+  },
+  "JSWSTEEL": {
+    "score": 0.1762,
+    "reasoning": "Based on 9 headlines",
+    "key_signal": "[NEWS] 3 Fundamentally Strong Steel Stocks in India - Univest"
+  },
+  "M&M": {
+    "score": -0.0447,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Press Release"
+  },
+  "COALINDIA": {
+    "score": 0.099,
+    "reasoning": "Based on 9 headlines",
+    "key_signal": "[NEWS] Coal India up 3% in weak market; Geojit upgrades to 'Buy', sees 11% upside - Business Standar"
+  },
+  "BPCL": {
+    "score": -0.0365,
+    "reasoning": "Based on 4 headlines",
+    "key_signal": "[NSE] Updates"
+  },
+  "HAVELLS": {
+    "score": 0.1213,
+    "reasoning": "Based on 9 headlines",
+    "key_signal": "[NEWS] Earnings Miss: Havells India Limited Missed EPS By 33% And Analysts Are Revising Their Foreca"
+  },
+  "BERGEPAINT": {
+    "score": 0.0151,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Berger Paints India Ltd. (BERGEPAINT) Share Price Sees Significant Rise - Univest"
+  },
+  "MARICO": {
+    "score": -0.0414,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Press Release"
+  },
+  "DABUR": {
+    "score": -0.035,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] General Updates"
+  },
+  "GODREJCP": {
+    "score": -0.0339,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Copy of Newspaper Publication"
+  },
+  "COLPAL": {
+    "score": -0.1476,
+    "reasoning": "Based on 9 headlines",
+    "key_signal": "[NEWS] Colgate Palmolive shares fall nearly 4% today after Q2 results, brokerages divided; should yo"
+  },
+  "LUPIN": {
+    "score": -0.035,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] General Updates"
+  },
+  "BIOCON": {
+    "score": -0.035,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] General Updates"
+  },
+  "AUROPHARMA": {
+    "score": -0.1172,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Aurobindo Pharma, Biocon, Glenmark shares fall over 5%; here is why pharma stocks are falling"
+  },
+  "LALPATHLAB": {
+    "score": -0.035,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] General Updates"
+  },
+  "CEATLTD": {
+    "score": -0.0594,
+    "reasoning": "Based on 3 headlines",
+    "key_signal": "[NSE] Action(s) taken or orders passed"
+  },
+  "SBICARD": {
+    "score": 0.0683,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] SBI Card slips 3% on posting Q4 results; Motilal Oswal, Emkay trim targets - Business Standar"
+  },
+  "M&MFIN": {
+    "score": -0.0435,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Updates"
+  },
+  "LICHSGFIN": {
+    "score": -0.0665,
+    "reasoning": "Based on 6 headlines",
+    "key_signal": "[NSE] Cessation"
+  },
+  "RECLTD": {
+    "score": -0.0446,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Shareholders meeting"
+  },
+  "PFC": {
+    "score": -0.035,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] General Updates"
+  },
+  "MUTHOOTFIN": {
+    "score": 0.0006,
+    "reasoning": "Based on 9 headlines",
+    "key_signal": "[NEWS] Muthoot Finance shares fall over 14% following weak sequential results in Q1; here\u2019s what ana"
+  },
+  "SHRIRAMFIN": {
+    "score": -0.0339,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Copy of Newspaper Publication"
+  },
+  "NAUKRI": {
+    "score": 0.0411,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Diversification/Disinvestment"
+  },
+  "DELHIVERY": {
+    "score": -0.0362,
+    "reasoning": "Based on 4 headlines",
+    "key_signal": "[NSE] Shareholders meeting"
+  },
+  "TATAPOWER": {
+    "score": -0.0358,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Tata Power Signs Bhutan Energy MoU; Shares Fall 2.13% - HDFC Sky"
+  },
+  "NHPC": {
+    "score": -0.0375,
+    "reasoning": "Based on 5 headlines",
+    "key_signal": "[NSE] Shareholders meeting"
+  },
+  "OBEROIRLTY": {
+    "score": -0.0282,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates"
+  },
+  "GODREJPROP": {
+    "score": -0.0372,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Press Release"
+  },
+  "PRESTIGE": {
+    "score": -0.0447,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Press Release"
+  },
+  "PHOENIXLTD": {
+    "score": -0.0282,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates"
+  },
+  "ZYDUSLIFE": {
+    "score": 0.2486,
+    "reasoning": "Based on 9 headlines",
+    "key_signal": "[NEWS] Zydus Lifesciences shares rise 3% to 52-week high on inking MoU with Apollo Hospitals to expa"
+  },
+  "LAURUSLABS": {
+    "score": 0.1895,
+    "reasoning": "Based on 9 headlines",
+    "key_signal": "[NEWS] Laurus Labs Limited's (NSE:LAURUSLABS) Popularity With Investors Is Under Threat From Overpri"
+  },
+  "TATACHEM": {
+    "score": -0.1009,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Bagging/Receiving of orders/contracts"
+  },
+  "PETRONET": {
+    "score": -0.0446,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Shareholders meeting"
+  },
+  "GAIL": {
+    "score": -0.0446,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Shareholders meeting"
+  },
+  "IOC": {
+    "score": 0.0717,
+    "reasoning": "Based on 9 headlines",
+    "key_signal": "[NEWS] Why Reliance Industries, BPCL, HPCL, IOC shares are falling today - Business Today"
+  },
+  "VEDL": {
+    "score": -0.0804,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Stock market crash: Vedanta, Hindustan Zinc, HFCL tumble over 5% as NIFTY slips below 24,000 "
+  },
+  "NMDC": {
+    "score": -0.1287,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Cessation"
+  },
+  "SAIL": {
+    "score": -0.1287,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Cessation"
+  },
+  "NATIONALUM": {
+    "score": 0.3413,
+    "reasoning": "Based on 9 headlines",
+    "key_signal": "[NEWS] Hindalco, NALCO, Vedanta Aluminium shares decline up to 5%, here is why aluminium makers are "
+  },
+  "DMART": {
+    "score": -0.035,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] General Updates"
+  },
+  "TRENT": {
+    "score": 0.1598,
+    "reasoning": "Based on 9 headlines",
+    "key_signal": "[NEWS] 3 Fundamentally Strong Specialty Retail Stocks in India - Univest"
+  },
+  "RELAXO": {
+    "score": 0.1686,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Relaxo Footwears Ltd leads gainers in 'A' group - Business Standard"
+  },
+  "MANYAVAR": {
+    "score": -0.0282,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates"
+  },
+  "CANFINHOME": {
+    "score": -0.0323,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Outcome of Board Meeting"
+  }
+}
