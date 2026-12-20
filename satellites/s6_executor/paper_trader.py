@@ -4,6 +4,7 @@ from unittest import signals
 import pandas as pd
 import numpy as np
 import json
+import math
 from pathlib import Path
 from datetime import date, datetime
 from loguru import logger
@@ -52,6 +53,33 @@ class PaperTrader:
         if self.STATE_FILE.exists():
             with open(self.STATE_FILE) as f:
                 state = json.load(f)
+
+            for symbol, position in state.get("positions", {}).items():
+                if (
+                    position.get("direction") != "SHORT"
+                    or "entry_cost" in position
+                ):
+                    continue
+
+                entry_cost = next(
+                    (
+                        trade.get("costs", 0.0)
+                        for trade in reversed(state.get("trade_log", []))
+                        if trade.get("symbol") == symbol
+                        and trade.get("date") == position.get("entry_date")
+                        and trade.get("direction") == "SHORT"
+                        and "exit_price" not in trade
+                    ),
+                    0.0,
+                )
+                position["entry_cost"] = entry_cost
+                state["cash"] += (
+                    2 * position["shares"] * position["entry_price"]
+                )
+                logger.warning(
+                    f"[S6] Migrated legacy SHORT accounting for {symbol}"
+                )
+
             logger.info(
                 f"[S6] Portfolio loaded: "
                 f"cash=₹{state['cash']:,.0f}, "
@@ -67,12 +95,24 @@ class PaperTrader:
 
     # Portfolio Valuation
     def portfolio_value(self, current_prices: dict) -> float:
-        """Total portfolio value: cash + mark-to-market positions."""
+        """Return equity after marking longs as assets and shorts as liabilities."""
         position_value = sum(
-            pos["shares"] * current_prices.get(sym, pos["entry_price"])
+            (1 if pos.get("direction", "LONG") == "LONG" else -1)
+            * pos["shares"]
+            * current_prices.get(sym, pos["entry_price"])
             for sym, pos in self.state["positions"].items()
         )
         return self.state["cash"] + position_value
+
+    def gross_exposure(self, current_prices: dict) -> float:
+        """Return the marked absolute value of all open positions."""
+        return sum(
+            abs(
+                pos["shares"]
+                * current_prices.get(symbol, pos["entry_price"])
+            )
+            for symbol, pos in self.state["positions"].items()
+        )
 
     def daily_pnl(self, current_prices: dict) -> float:
         total_value = self.portfolio_value(current_prices)
@@ -86,7 +126,11 @@ class PaperTrader:
         Returns: 'CLEAR', 'LEVEL1', 'LEVEL2', 'LEVEL3'
         """
         total_value = self.portfolio_value(current_prices)
-        daily_dd    = self.daily_pnl(current_prices) / self.initial_capital
+        previous_value = (
+            self.state["daily_log"][-1].get("portfolio_value")
+            if self.state["daily_log"]
+            else self.initial_capital
+        )
 
         # Update peak
         if total_value > self.state["peak_value"]:
@@ -97,11 +141,25 @@ class PaperTrader:
         if weekly_dd >= CB_CFG["level3_weekly_drawdown_pct"]:
             logger.warning(f"[S6] ⛔ CIRCUIT BREAKER LEVEL 3 — weekly DD {weekly_dd:.1%}")
             return "LEVEL3"
-        elif daily_dd <= -CB_CFG["level2_daily_drawdown_pct"]:
-            logger.warning(f"[S6] 🔴 CIRCUIT BREAKER LEVEL 2 — daily DD {daily_dd:.1%}")
+
+        if (
+            not isinstance(previous_value, (int, float))
+            or not math.isfinite(previous_value)
+            or previous_value <= 0
+            or not math.isfinite(total_value)
+        ):
+            logger.error(
+                "[S6] Invalid portfolio value for daily drawdown; "
+                "blocking new entries with LEVEL2"
+            )
             return "LEVEL2"
-        elif daily_dd <= -CB_CFG["level1_daily_drawdown_pct"]:
-            logger.warning(f"[S6] 🟡 CIRCUIT BREAKER LEVEL 1 — daily DD {daily_dd:.1%}")
+
+        daily_return = (total_value / previous_value) - 1
+        if daily_return <= -CB_CFG["level2_daily_drawdown_pct"]:
+            logger.warning(f"[S6] 🔴 CIRCUIT BREAKER LEVEL 2 — daily DD {daily_return:.1%}")
+            return "LEVEL2"
+        elif daily_return <= -CB_CFG["level1_daily_drawdown_pct"]:
+            logger.warning(f"[S6] 🟡 CIRCUIT BREAKER LEVEL 1 — daily DD {daily_return:.1%}")
             return "LEVEL1"
         return "CLEAR"
 
@@ -144,20 +202,74 @@ class PaperTrader:
                 exit_reason = "max_hold_period"
 
             # Trailing stop
-            elif (pnl_pct >= S6_CFG["trailing_stop_trigger_pct"] and pnl_pct <= S6_CFG["trailing_stop_trigger_pct"] - S6_CFG["trailing_stop_retrace_pct"]):
-                exit_reason = "trailing_stop"
+            else:
+                trailing_active = pos.get("trailing_stop_active", False)
+                favorable_price = pos.get("trailing_stop_favorable_price")
+
+                if not trailing_active:
+                    if pnl_pct >= S6_CFG["trailing_stop_trigger_pct"]:
+                        pos["trailing_stop_active"] = True
+                        pos["trailing_stop_favorable_price"] = price
+                elif (
+                    not isinstance(favorable_price, (int, float))
+                    or not math.isfinite(favorable_price)
+                    or favorable_price <= 0
+                ):
+                    # Legacy positions have no trailing-stop metadata. Start
+                    # tracking from this observation rather than exiting now.
+                    pos["trailing_stop_favorable_price"] = price
+                else:
+                    if pos["direction"] == "SHORT":
+                        favorable_price = min(favorable_price, price)
+                        favorable_profit_pct = (
+                            (entry_price - favorable_price) / entry_price
+                        )
+                    else:
+                        favorable_price = max(favorable_price, price)
+                        favorable_profit_pct = (
+                            (favorable_price - entry_price) / entry_price
+                        )
+                    pos["trailing_stop_favorable_price"] = favorable_price
+
+                    if (
+                        favorable_profit_pct >= S6_CFG["trailing_stop_trigger_pct"]
+                        and pnl_pct
+                        <= favorable_profit_pct
+                        - S6_CFG["trailing_stop_retrace_pct"]
+                    ):
+                        exit_reason = "trailing_stop"
 
             if exit_reason:
+                entry_cost = pos.get("entry_cost")
+                if entry_cost is None:
+                    entry_cost = next(
+                        (
+                            trade.get("costs", 0.0)
+                            for trade in reversed(self.state["trade_log"])
+                            if trade.get("symbol") == symbol
+                            and trade.get("date") == entry_date
+                            and trade.get("direction") == pos["direction"]
+                            and "exit_price" not in trade
+                        ),
+                        0.0,
+                    )
+
                 if pos["direction"] == "LONG":
                     exit_exec = compute_costs("SHORT", shares, price, is_entry=False)
-                    proceeds  = shares * price - exit_exec.total_cost
-                    pnl       = proceeds - (shares * entry_price)
+                    cash_change = shares * price - exit_exec.total_cost
+                    pnl = (
+                        shares * (price - entry_price)
+                        - entry_cost
+                        - exit_exec.total_cost
+                    )
                 else:  # SHORT
-                    # Profit = entry price - exit price (we sold high, buy back low)
                     exit_exec = compute_costs("LONG", shares, price, is_entry=True)
-                    proceeds  = shares * entry_price  # We already received this
-                    buyback   = shares * price + exit_exec.total_cost
-                    pnl       = proceeds - buyback
+                    cash_change = -(shares * price + exit_exec.total_cost)
+                    pnl = (
+                        shares * (entry_price - price)
+                        - entry_cost
+                        - exit_exec.total_cost
+                    )
 
                 trade_record = {
                     "date":         run_date,
@@ -170,10 +282,10 @@ class PaperTrader:
                     "pnl_pct":      round(pnl_pct * 100, 3),
                     "exit_reason":  exit_reason,
                     "days_held":    days_held,
-                    "costs":        round(exit_exec.total_cost, 2),
+                    "costs":        round(entry_cost + exit_exec.total_cost, 2),
                 }
 
-                self.state["cash"] += proceeds
+                self.state["cash"] += cash_change
                 self.state["trade_log"].append(trade_record)
                 to_close.append(symbol)
                 exits.append(trade_record)
@@ -210,15 +322,6 @@ class PaperTrader:
     ) -> list:
 
         entries = []
-        total_value = self.portfolio_value(current_prices)
-        current_exp = 1 - (self.state["cash"] / total_value)
-
-        if current_exp >= S6_CFG["max_total_exposure_pct"]:
-            logger.info(
-                f"[S6] Max exposure reached "
-                f"({current_exp:.1%}) — no new entries"
-            )
-            return entries
 
         cb = self.state.get("circuit_breaker", "CLEAR")
         if cb in ["LEVEL2", "LEVEL3"]:
@@ -256,6 +359,19 @@ class PaperTrader:
             if direction == "SHORT" and not allow_short:
                 continue
 
+            total_value = self.portfolio_value(current_prices)
+            gross_exposure = self.gross_exposure(current_prices)
+            if (
+                not math.isfinite(total_value)
+                or total_value <= 0
+                or not math.isfinite(gross_exposure)
+            ):
+                logger.error(
+                    "[S6] Invalid portfolio equity or gross exposure; "
+                    "blocking new entries"
+                )
+                break
+
             sizing = compute_position_size(
                 capital        = total_value,
                 win_prob       = win_prob,
@@ -268,7 +384,30 @@ class PaperTrader:
 
             shares     = sizing["shares"]
             entry_exec = compute_costs(direction, shares, price, is_entry=True)
-            cash_needed = shares * price + entry_exec.total_cost
+            proposed_exposure = shares * price
+            projected_equity = total_value - entry_exec.total_cost
+            remaining_exposure = (
+                S6_CFG["max_total_exposure_pct"] * projected_equity
+                - gross_exposure
+            )
+
+            if (
+                not math.isfinite(projected_equity)
+                or projected_equity <= 0
+                or proposed_exposure > remaining_exposure
+            ):
+                logger.info(
+                    f"[S6] {symbol} entry rejected: proposed exposure "
+                    f"₹{proposed_exposure:,.0f} exceeds remaining limit "
+                    f"₹{max(remaining_exposure, 0):,.0f}"
+                )
+                continue
+
+            cash_needed = (
+                shares * price + entry_exec.total_cost
+                if direction == "LONG"
+                else entry_exec.total_cost
+            )
 
             min_position_value = 5000  # Minimum ₹5,000 per position
             if shares * price < min_position_value:
@@ -279,13 +418,19 @@ class PaperTrader:
                 logger.warning(f"[S6] Insufficient cash for {symbol}")
                 continue
 
-            self.state["cash"] -= cash_needed
+            if direction == "LONG":
+                self.state["cash"] -= cash_needed
+            else:
+                self.state["cash"] += shares * price - entry_exec.total_cost
             self.state["positions"][symbol] = {
                 "shares":      shares,
                 "entry_price": price,
                 "entry_date":  run_date,
                 "direction":   direction,
                 "win_prob":    round(win_prob, 4),
+                "entry_cost":  entry_exec.total_cost,
+                "trailing_stop_active": False,
+                "trailing_stop_favorable_price": None,
             }
 
             trade_record = {
@@ -303,6 +448,18 @@ class PaperTrader:
 
             self.state["trade_log"].append(trade_record)
             entries.append(trade_record)
+            total_value = self.portfolio_value(current_prices)
+            gross_exposure = self.gross_exposure(current_prices)
+            if (
+                not math.isfinite(total_value)
+                or total_value <= 0
+                or not math.isfinite(gross_exposure)
+            ):
+                logger.error(
+                    "[S6] Invalid portfolio equity or gross exposure after "
+                    "entry; blocking further entries"
+                )
+                break
 
             logger.info(
                 f"[S6] ENTER {direction} {symbol}: "
