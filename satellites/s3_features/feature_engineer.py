@@ -260,7 +260,11 @@ def compute_cross_sectional_features(price_df: pd.DataFrame) -> pd.DataFrame:
 
 # Main Builder
 
-def build_feature_matrix(universe_df: pd.DataFrame, run_date: date) -> dict | None:
+def build_feature_matrix(
+    universe_df: pd.DataFrame,
+    run_date: date,
+    sentiment_df: pd.DataFrame | None = None,
+) -> dict | None:
     logger.info(f"[S3] Building feature matrix for {run_date} ({len(universe_df)} stocks)")
 
     symbols = universe_df["symbol"].tolist()
@@ -287,7 +291,8 @@ def build_feature_matrix(universe_df: pd.DataFrame, run_date: date) -> dict | No
 
     # Sentiment placeholder (zeros until S2 is live)
     try:
-        sentiment_df = build_sentiment_features(run_date, symbols)
+        if sentiment_df is None:
+            sentiment_df = build_sentiment_features(run_date, symbols)
         full = full.merge(
             sentiment_df[[
                 "symbol", "raw_sentiment", "sentiment_momentum",

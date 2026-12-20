@@ -172,6 +172,12 @@ pip install -r requirements.txt
 # Daily pipeline (run after 3:30 PM IST)
 python run_pipeline.py
 
+# Safe architecture dry-run (no downloads, model calls, or portfolio-state writes)
+python run_pipeline.py --dry-run
+
+# Run a satellite and its required dependencies
+python run_pipeline.py --stage S3 --dry-run
+
 # Dashboard
 python dashboard/daily_report.py
 
@@ -181,6 +187,9 @@ python satellites/s4_forecaster/xgb_model.py
 # Backtest
 python scripts/backtest.py
 ```
+
+Pipeline run and stage status metadata is stored in
+`data/records/punk_records.sqlite3`.
 
 ---
 
