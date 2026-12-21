@@ -43,7 +43,13 @@ def _run_s2(
     context: PipelineContext,
     inputs: Mapping[str, dict[str, Any]],
 ) -> dict[str, Any]:
-    universe = inputs["S1"]["universe"]
+    universe = inputs.get("S1", {}).get("universe")
+    if not isinstance(universe, pd.DataFrame) or universe.empty:
+        raise RuntimeError("S2 requires a non-empty S1 approved universe")
+    if "symbol" not in universe.columns:
+        raise RuntimeError("S2 requires an S1 universe with a symbol column")
+    if universe["symbol"].isna().any():
+        raise RuntimeError("S2 requires valid S1 universe symbols")
     symbols = universe["symbol"].tolist()
     if context.dry_run:
         return {
@@ -70,8 +76,14 @@ def _run_s3(
     context: PipelineContext,
     inputs: Mapping[str, dict[str, Any]],
 ) -> dict[str, Any]:
-    universe = inputs["S1"]["universe"]
-    sentiment = inputs["S2"]["sentiment"]
+    universe = inputs.get("S1", {}).get("universe")
+    sentiment = inputs.get("S2", {}).get("sentiment")
+    if not isinstance(universe, pd.DataFrame) or universe.empty:
+        raise RuntimeError("S3 requires a non-empty S1 approved universe")
+    if not isinstance(sentiment, pd.DataFrame) or sentiment.empty:
+        raise RuntimeError("S3 requires non-empty S2 sentiment features")
+    if "symbol" not in sentiment.columns:
+        raise RuntimeError("S3 requires S2 sentiment with a symbol column")
     if context.dry_run:
         features = universe.merge(sentiment, on="symbol", how="left")
         features["ret_5d"] = 0.01
@@ -113,7 +125,9 @@ def _run_s7(
     from satellites.s7_regime.regime_detector import detect_regime
 
     regime = detect_regime(_run_date(context))
-    if regime.get("regime_label") == "UNKNOWN":
+    if not isinstance(regime, dict):
+        raise RuntimeError("S7 returned an invalid regime result")
+    if regime.get("regime_label") in (None, "", "UNKNOWN"):
         raise RuntimeError("S7 returned UNKNOWN; regime inference is unavailable")
     return {"regime": regime}
 
@@ -122,8 +136,16 @@ def _run_s4(
     context: PipelineContext,
     inputs: Mapping[str, dict[str, Any]],
 ) -> dict[str, Any]:
-    features = inputs["S3"]["features"]
-    regime = inputs["S7"]["regime"]
+    features = inputs.get("S3", {}).get("features")
+    regime = inputs.get("S7", {}).get("regime")
+    if not isinstance(features, pd.DataFrame) or features.empty:
+        raise RuntimeError("S4 requires a non-empty S3 feature matrix")
+    if "symbol" not in features.columns:
+        raise RuntimeError("S4 requires S3 features with a symbol column")
+    if not isinstance(regime, dict):
+        raise RuntimeError("S4 requires a valid S7 regime output")
+    if not regime.get("regime_label"):
+        raise RuntimeError("S4 requires an S7 regime label")
     if context.dry_run:
         signals = pd.DataFrame(
             {
@@ -173,6 +195,10 @@ def _run_s5(
     from satellites.s5_retraining.monitor import run_monitoring
 
     monitoring = run_monitoring()
+    if not isinstance(monitoring, dict):
+        raise RuntimeError("S5 returned an invalid monitoring result")
+    if "retrain_triggered" not in monitoring:
+        raise RuntimeError("S5 monitoring result is missing retrain_triggered")
     retraining_requested = bool(monitoring.get("retrain_triggered"))
     retraining = {
         "requested": retraining_requested,
@@ -231,9 +257,19 @@ def _run_s6(
 
     from satellites.s6_executor.paper_trader import PaperTrader
 
-    universe = inputs["S1"]["universe"]
-    signals = inputs["S4"]["signals"]
-    regime = inputs["S4"]["regime"]
+    universe = inputs.get("S1", {}).get("universe")
+    signals = inputs.get("S4", {}).get("signals")
+    regime = inputs.get("S4", {}).get("regime")
+    if not isinstance(universe, pd.DataFrame) or universe.empty:
+        raise RuntimeError("S6 requires a non-empty S1 approved universe")
+    if not {"symbol", "close"}.issubset(set(universe.columns)):
+        raise RuntimeError("S6 requires S1 universe symbol and close columns")
+    if not isinstance(signals, pd.DataFrame) or signals.empty:
+        raise RuntimeError("S6 requires non-empty S4 forecast signals")
+    if not {"symbol", "direction"}.issubset(set(signals.columns)):
+        raise RuntimeError("S6 requires S4 symbol and direction columns")
+    if not isinstance(regime, str) or not regime.strip():
+        raise RuntimeError("S6 requires a valid S4 regime label")
     current_prices = dict(zip(universe["symbol"], universe["close"]))
     if not current_prices:
         raise RuntimeError("S6 requires prices from the approved S1 universe")
