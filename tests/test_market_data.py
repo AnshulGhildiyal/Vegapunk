@@ -1,4 +1,4 @@
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 
 import pandas as pd
 import pytest
@@ -713,3 +713,112 @@ def test_invalid_requested_trading_date_writes_no_partitions(tmp_path):
 
     assert not (root / "raw").exists()
     assert not (root / "normalized").exists()
+
+
+def test_store_reads_canonical_normalized_range(tmp_path):
+    store = ParquetMarketDataStore(tmp_path / "market")
+    canonical = pd.DataFrame(
+        {
+            "symbol": ["RELIANCE"],
+            "exchange": ["NSE"],
+            "trading_date": ["2026-12-18"],
+            "open": [100.0],
+            "high": [110.0],
+            "low": [95.0],
+            "close": [105.0],
+            "volume": [1000],
+            "source": ["yfinance"],
+            "ingestion_timestamp": ["2026-12-18T12:00:00Z"],
+        }
+    )
+    store.write_normalized(canonical)
+
+    result = store.read_normalized_range(
+        "2026-12-17",
+        "2026-12-18",
+        symbols=["RELIANCE"],
+    )
+
+    assert tuple(result.columns) == MARKET_DATA_COLUMNS
+    assert len(result) == 1
+    assert result.loc[0, "symbol"] == "RELIANCE"
+
+
+def test_s3_loads_canonical_market_data_and_preserves_explicit_sentiment(
+    tmp_path, monkeypatch
+):
+    from satellites.s3_features import feature_engineer
+
+    store = ParquetMarketDataStore(tmp_path / "market")
+    end_date = date(2026, 12, 18)
+    for offset in range(30):
+        trading_date = end_date - timedelta(days=29 - offset)
+        close = 100.0 + offset
+        store.write_normalized(
+            pd.DataFrame(
+                {
+                    "symbol": ["RELIANCE"],
+                    "exchange": ["NSE"],
+                    "trading_date": [trading_date.isoformat()],
+                    "open": [close - 1.0],
+                    "high": [close + 2.0],
+                    "low": [close - 2.0],
+                    "close": [close],
+                    "volume": [100000 + offset],
+                    "source": ["yfinance"],
+                    "ingestion_timestamp": [
+                        "2026-12-18T12:00:00Z"
+                    ],
+                }
+            )
+        )
+
+    monkeypatch.setattr(feature_engineer, "MARKET_DATA_STORE", store)
+    monkeypatch.setattr(feature_engineer, "PROCESSED_DIR", tmp_path / "processed")
+    universe = pd.DataFrame(
+        {
+            "symbol": ["RELIANCE"],
+            "close": [129.0],
+        }
+    )
+    sentiment = pd.DataFrame(
+        {
+            "symbol": ["RELIANCE"],
+            "raw_sentiment": [0.25],
+            "sentiment_momentum": [0.05],
+            "sentiment_volume": [1.2],
+            "sentiment_volatility": [0.10],
+        }
+    )
+
+    result = feature_engineer.build_feature_matrix(
+        universe,
+        end_date,
+        sentiment_df=sentiment,
+    )
+
+    assert result is not None
+    assert result["n_stocks"] == 1
+    assert tuple(result["xgb"]["symbol"]) == ("RELIANCE",)
+    assert result["xgb"].loc[0, "raw_sentiment"] == pytest.approx(0.25)
+    assert result["xgb"].loc[0, "close"] == pytest.approx(129.0)
+    assert {"ret_1d", "vol_ratio_5d", "rsi_14"}.issubset(
+        set(result["xgb"].columns)
+    )
+
+
+def test_s3_missing_canonical_market_data_raises_actionable_error(tmp_path, monkeypatch):
+    from satellites.s3_features import feature_engineer
+
+    monkeypatch.setattr(
+        feature_engineer,
+        "MARKET_DATA_STORE",
+        ParquetMarketDataStore(tmp_path / "missing_market"),
+    )
+
+    with pytest.raises(FileNotFoundError, match="Canonical normalized market data is missing"):
+        feature_engineer.load_price_history(
+            ["RELIANCE"],
+            date(2026, 12, 18),
+            lookback_days=120,
+        )
