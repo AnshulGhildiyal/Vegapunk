@@ -233,6 +233,57 @@ class ParquetMarketDataStore:
         self._write_parquet(canonical, normalized_path)
         return raw_path, normalized_path
 
+    def read_normalized_range(
+        self,
+        start_date: date | str,
+        end_date: date | str,
+        *,
+        symbols: list[str] | None = None,
+    ) -> pd.DataFrame:
+        """Read validated canonical partitions for an inclusive date range."""
+        start = pd.Timestamp(self._date_string(start_date))
+        end = pd.Timestamp(self._date_string(end_date))
+        if end < start:
+            raise ValueError(
+                f"Invalid normalized market-data range: end date {end.date()} "
+                f"is before start date {start.date()}"
+            )
+
+        frames = []
+        for partition in sorted(self.normalized_root.glob("trading_date=*/data.parquet")):
+            partition_name = partition.parent.name
+            partition_date_text = partition_name.removeprefix("trading_date=")
+            try:
+                partition_date = pd.Timestamp(
+                    self._date_string(partition_date_text)
+                )
+            except ValueError as exc:
+                raise MarketDataValidationError(
+                    f"Invalid normalized partition date: {partition}"
+                ) from exc
+            if start <= partition_date <= end:
+                frame = pd.read_parquet(partition)
+                frames.append(validate_market_data(frame))
+
+        if not frames:
+            raise FileNotFoundError(
+                "Canonical normalized market data is missing for "
+                f"{start.date().isoformat()} through {end.date().isoformat()} "
+                f"under {self.normalized_root}"
+            )
+
+        result = pd.concat(frames, ignore_index=True)
+        if symbols is not None:
+            result = result[result["symbol"].isin(symbols)].copy()
+        if result.empty:
+            requested = ", ".join(symbols) if symbols else "all symbols"
+            raise FileNotFoundError(
+                "Canonical normalized market data does not contain "
+                f"{requested} for {start.date().isoformat()} through "
+                f"{end.date().isoformat()}"
+            )
+        return result.sort_values(["symbol", "trading_date"]).reset_index(drop=True)
+
     def _source_destination(
         self,
         source: str,

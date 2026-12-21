@@ -8,10 +8,18 @@ from loguru import logger
 import yaml
 import sys
 
+from vegapunk.market_data import (
+    MarketDataValidationError,
+    ParquetMarketDataStore,
+)
+
 with open("config/config.yaml") as f:
     CONFIG = yaml.safe_load(f)
 
 RAW_DIR = Path(CONFIG["paths"]["data_raw"]) / "bhavcopy"
+MARKET_DATA_STORE = ParquetMarketDataStore()
+MARKET_DATA_SOURCE = "yfinance"
+MARKET_DATA_EXCHANGE = CONFIG["s1"]["exchange"]
 
 
 sys.path.insert(0, ".")
@@ -81,6 +89,32 @@ def download_year_chunk(symbols: list[str], start: str, end: str) -> int:
 
         if records:
             df = pd.DataFrame(records)
+            try:
+                MARKET_DATA_STORE.ingest_bhavcopy(
+                    df,
+                    trading_date=dt_date,
+                    source=MARKET_DATA_SOURCE,
+                    exchange=MARKET_DATA_EXCHANGE,
+                )
+            except FileExistsError as exc:
+                logger.warning(
+                    f"[HIST] Canonical market-data partition already exists "
+                    f"for {dt_date}: {exc}"
+                )
+                continue
+            except (MarketDataValidationError, ValueError) as exc:
+                logger.error(
+                    f"[HIST] Rejected invalid downloaded market data "
+                    f"for {dt_date}: {exc}"
+                )
+                continue
+            except Exception as exc:
+                logger.error(
+                    f"[HIST] Canonical market-data ingestion failed "
+                    f"for {dt_date}: {exc}"
+                )
+                continue
+
             df.to_parquet(local, index=False)
             saved += 1
 

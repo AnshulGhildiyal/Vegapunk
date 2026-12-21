@@ -6,32 +6,36 @@ from loguru import logger
 import yaml
 
 from satellites.s2_sentiment.sentiment_engine import build_sentiment_features
+from vegapunk.market_data import ParquetMarketDataStore
 
 with open("config/config.yaml") as f:
     CONFIG = yaml.safe_load(f)
 
 PROCESSED_DIR = Path(CONFIG["paths"]["data_processed"])
 RAW_DIR = Path(CONFIG["paths"]["data_raw"]) / "bhavcopy"
+MARKET_DATA_STORE = ParquetMarketDataStore()
 
 
 def load_price_history(symbols: list[str], end_date: date, lookback_days: int = 120) -> pd.DataFrame:
-    frames = []
-    for i in range(lookback_days):
-        dt = end_date - timedelta(days=i)
-        local = RAW_DIR / f"bhavcopy_{dt.isoformat()}.parquet"
-        if not local.exists():
-            continue
-        df = pd.read_parquet(local)
-        df = df[df["symbol"].isin(symbols)]
-        frames.append(df)
+    start_date = end_date - timedelta(days=lookback_days - 1)
+    canonical = MARKET_DATA_STORE.read_normalized_range(
+        start_date,
+        end_date,
+        symbols=symbols,
+    )
+    history = canonical.rename(columns={"trading_date": "date"}).copy()
+    history["date"] = history["date"].dt.strftime("%Y-%m-%d")
+    history = (
+        history
+        .drop_duplicates(subset=["symbol", "date"])
+        .sort_values(["symbol", "date"])
+        .reset_index(drop=True)
+    )
 
-    if not frames:
-        logger.error(f"[S3] No cached data found for lookback ending {end_date}")
-        return pd.DataFrame()
-
-    history = (pd.concat(frames).drop_duplicates(subset=["symbol", "date"]).sort_values(["symbol", "date"]).reset_index(drop=True))
-
-    logger.info(f"[S3] Loaded {len(frames)} days × {history['symbol'].nunique()} symbols")
+    logger.info(
+        f"[S3] Loaded canonical market data for "
+        f"{history['symbol'].nunique()} symbols"
+    )
     return history
 
 

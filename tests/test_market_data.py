@@ -1,4 +1,4 @@
-from datetime import datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 
 import pandas as pd
 import pytest
@@ -11,6 +11,289 @@ from vegapunk.market_data import (
     canonicalize_bhavcopy,
     validate_market_data,
 )
+
+
+def _mock_yahoo_download(
+    two_dates=False,
+    invalidate=False,
+):
+    dates = ["2026-12-18", "2026-12-19"] if two_dates else ["2026-12-18"]
+    frames = {}
+    for symbol in ("RELIANCE.NS", "TCS.NS"):
+        rows = []
+        for offset, date_string in enumerate(dates):
+            base = 100.0 + offset
+            rows.append(
+                {
+                    "Open": base,
+                    "High": base + (3.0 if not invalidate else -5.0),
+                    "Low": base - 5.0,
+                    "Close": base + 2.0,
+                    "Volume": 1000 + offset,
+                }
+            )
+        frames[symbol] = pd.DataFrame(
+            rows,
+            index=pd.to_datetime(dates),
+        )
+    return pd.concat(frames, axis=1)
+
+
+def test_daily_bhavcopy_downloader_ingests_legacy_and_canonical_data(
+    tmp_path, monkeypatch
+):
+    from satellites.s1_universe import bhavcopy_downloader
+
+    legacy_root = tmp_path / "legacy"
+    legacy_root.mkdir()
+    store = ParquetMarketDataStore(tmp_path / "market")
+    monkeypatch.setattr(bhavcopy_downloader, "RAW_DIR", legacy_root)
+    monkeypatch.setattr(bhavcopy_downloader, "MARKET_DATA_STORE", store)
+    monkeypatch.setattr(
+        bhavcopy_downloader,
+        "get_nse_universe_symbols",
+        lambda: ["RELIANCE.NS", "TCS.NS"],
+    )
+    monkeypatch.setattr(
+        bhavcopy_downloader.yf,
+        "download",
+        lambda **kwargs: _mock_yahoo_download(),
+    )
+
+    result = bhavcopy_downloader.download_bulk_history(
+        date(2026, 12, 18),
+        days=30,
+    )
+
+    assert set(result) == {"2026-12-18"}
+    legacy_path = legacy_root / "bhavcopy_2026-12-18.parquet"
+    assert legacy_path.exists()
+    raw = pd.read_parquet(
+        tmp_path
+        / "market"
+        / "raw"
+        / "source=yfinance"
+        / "trading_date=2026-12-18"
+        / "data.parquet"
+    )
+    normalized = pd.read_parquet(
+        tmp_path
+        / "market"
+        / "normalized"
+        / "trading_date=2026-12-18"
+        / "data.parquet"
+    )
+    assert "traded_value_cr" in raw.columns
+    assert tuple(normalized.columns) == MARKET_DATA_COLUMNS
+    assert set(normalized["source"]) == {"yfinance"}
+    assert set(normalized["exchange"]) == {"NSE"}
+
+
+def test_historical_downloader_ingests_each_date_separately(
+    tmp_path, monkeypatch
+):
+    from satellites.s1_universe import historical_downloader
+
+    legacy_root = tmp_path / "legacy"
+    legacy_root.mkdir()
+    store = ParquetMarketDataStore(tmp_path / "market")
+    monkeypatch.setattr(historical_downloader, "RAW_DIR", legacy_root)
+    monkeypatch.setattr(historical_downloader, "MARKET_DATA_STORE", store)
+    monkeypatch.setattr(
+        historical_downloader,
+        "_local_path",
+        lambda trading_date: legacy_root
+        / f"bhavcopy_{trading_date.isoformat()}.parquet",
+    )
+    monkeypatch.setattr(
+        historical_downloader.yf,
+        "download",
+        lambda **kwargs: _mock_yahoo_download(two_dates=True),
+    )
+
+    saved = historical_downloader.download_year_chunk(
+        ["RELIANCE.NS", "TCS.NS"],
+        "2026-12-18",
+        "2026-12-20",
+    )
+
+    assert saved == 2
+    for trading_date in ("2026-12-18", "2026-12-19"):
+        raw_path = (
+            tmp_path
+            / "market"
+            / "raw"
+            / "source=yfinance"
+            / f"trading_date={trading_date}"
+            / "data.parquet"
+        )
+        normalized_path = (
+            tmp_path
+            / "market"
+            / "normalized"
+            / f"trading_date={trading_date}"
+            / "data.parquet"
+        )
+        assert raw_path.exists()
+        assert normalized_path.exists()
+        raw = pd.read_parquet(raw_path)
+        normalized = pd.read_parquet(normalized_path)
+        assert "traded_value_cr" in raw.columns
+        assert tuple(normalized.columns) == MARKET_DATA_COLUMNS
+        validate_market_data(normalized)
+
+
+def test_daily_downloader_rejects_invalid_download_without_writing_partitions(
+    tmp_path, monkeypatch
+):
+    from satellites.s1_universe import bhavcopy_downloader
+
+    legacy_root = tmp_path / "legacy"
+    legacy_root.mkdir()
+    root = tmp_path / "market"
+    monkeypatch.setattr(bhavcopy_downloader, "RAW_DIR", legacy_root)
+    monkeypatch.setattr(
+        bhavcopy_downloader,
+        "MARKET_DATA_STORE",
+        ParquetMarketDataStore(root),
+    )
+    monkeypatch.setattr(
+        bhavcopy_downloader,
+        "get_nse_universe_symbols",
+        lambda: ["RELIANCE.NS"],
+    )
+    monkeypatch.setattr(
+        bhavcopy_downloader.yf,
+        "download",
+        lambda **kwargs: _mock_yahoo_download(invalidate=True),
+    )
+
+    result = bhavcopy_downloader.download_bulk_history(
+        date(2026, 12, 18),
+        days=30,
+    )
+
+    assert result == {}
+    assert not (legacy_root / "bhavcopy_2026-12-18.parquet").exists()
+    assert not (root / "raw").exists()
+    assert not (root / "normalized").exists()
+
+
+@pytest.mark.parametrize("existing_partition", ["raw", "normalized"])
+def test_daily_downloader_existing_partition_is_not_overwritten(
+    tmp_path, monkeypatch, existing_partition
+):
+    from satellites.s1_universe import bhavcopy_downloader
+
+    legacy_root = tmp_path / "legacy"
+    legacy_root.mkdir()
+    root = tmp_path / "market"
+    store = ParquetMarketDataStore(root)
+    source_data = pd.DataFrame(
+        {
+            "symbol": ["RELIANCE"],
+            "date": ["2026-12-18"],
+            "open": [100.0],
+            "high": [110.0],
+            "low": [95.0],
+            "close": [105.0],
+            "volume": [1000],
+            "traded_value_cr": [0.01],
+        }
+    )
+    if existing_partition == "raw":
+        partition_path = store.write_source(
+            source_data,
+            source="yfinance",
+            trading_date="2026-12-18",
+        )
+    else:
+        partition_path = store.write_normalized(
+            pd.DataFrame(
+                {
+                    "symbol": ["RELIANCE"],
+                    "exchange": ["NSE"],
+                    "trading_date": ["2026-12-18"],
+                    "open": [100.0],
+                    "high": [110.0],
+                    "low": [95.0],
+                    "close": [105.0],
+                    "volume": [1000],
+                    "source": ["yfinance"],
+                    "ingestion_timestamp": ["2026-12-18T12:00:00Z"],
+                }
+            )
+        )
+    original = partition_path.read_bytes()
+
+    monkeypatch.setattr(bhavcopy_downloader, "RAW_DIR", legacy_root)
+    monkeypatch.setattr(bhavcopy_downloader, "MARKET_DATA_STORE", store)
+    monkeypatch.setattr(
+        bhavcopy_downloader,
+        "get_nse_universe_symbols",
+        lambda: ["RELIANCE.NS"],
+    )
+    monkeypatch.setattr(
+        bhavcopy_downloader.yf,
+        "download",
+        lambda **kwargs: _mock_yahoo_download(),
+    )
+
+    bhavcopy_downloader.download_bulk_history(
+        date(2026, 12, 18),
+        days=30,
+    )
+
+    assert partition_path.read_bytes() == original
+    assert not (legacy_root / "bhavcopy_2026-12-18.parquet").exists()
+
+
+def test_historical_downloader_existing_canonical_partition_skips_legacy_file(
+    tmp_path, monkeypatch
+):
+    from satellites.s1_universe import historical_downloader
+
+    legacy_root = tmp_path / "legacy"
+    legacy_root.mkdir()
+    store = ParquetMarketDataStore(tmp_path / "market")
+    store.write_normalized(
+        pd.DataFrame(
+            {
+                "symbol": ["RELIANCE"],
+                "exchange": ["NSE"],
+                "trading_date": ["2026-12-18"],
+                "open": [100.0],
+                "high": [110.0],
+                "low": [95.0],
+                "close": [105.0],
+                "volume": [1000],
+                "source": ["yfinance"],
+                "ingestion_timestamp": ["2026-12-18T12:00:00Z"],
+            }
+        )
+    )
+    monkeypatch.setattr(historical_downloader, "RAW_DIR", legacy_root)
+    monkeypatch.setattr(historical_downloader, "MARKET_DATA_STORE", store)
+    monkeypatch.setattr(
+        historical_downloader,
+        "_local_path",
+        lambda trading_date: legacy_root
+        / f"bhavcopy_{trading_date.isoformat()}.parquet",
+    )
+    monkeypatch.setattr(
+        historical_downloader.yf,
+        "download",
+        lambda **kwargs: _mock_yahoo_download(),
+    )
+
+    saved = historical_downloader.download_year_chunk(
+        ["RELIANCE.NS", "TCS.NS"],
+        "2026-12-18",
+        "2026-12-20",
+    )
+
+    assert saved == 0
+    assert not (legacy_root / "bhavcopy_2026-12-18.parquet").exists()
 
 
 @pytest.fixture
@@ -430,3 +713,112 @@ def test_invalid_requested_trading_date_writes_no_partitions(tmp_path):
 
     assert not (root / "raw").exists()
     assert not (root / "normalized").exists()
+
+
+def test_store_reads_canonical_normalized_range(tmp_path):
+    store = ParquetMarketDataStore(tmp_path / "market")
+    canonical = pd.DataFrame(
+        {
+            "symbol": ["RELIANCE"],
+            "exchange": ["NSE"],
+            "trading_date": ["2026-12-18"],
+            "open": [100.0],
+            "high": [110.0],
+            "low": [95.0],
+            "close": [105.0],
+            "volume": [1000],
+            "source": ["yfinance"],
+            "ingestion_timestamp": ["2026-12-18T12:00:00Z"],
+        }
+    )
+    store.write_normalized(canonical)
+
+    result = store.read_normalized_range(
+        "2026-12-17",
+        "2026-12-18",
+        symbols=["RELIANCE"],
+    )
+
+    assert tuple(result.columns) == MARKET_DATA_COLUMNS
+    assert len(result) == 1
+    assert result.loc[0, "symbol"] == "RELIANCE"
+
+
+def test_s3_loads_canonical_market_data_and_preserves_explicit_sentiment(
+    tmp_path, monkeypatch
+):
+    from satellites.s3_features import feature_engineer
+
+    store = ParquetMarketDataStore(tmp_path / "market")
+    end_date = date(2026, 12, 18)
+    for offset in range(30):
+        trading_date = end_date - timedelta(days=29 - offset)
+        close = 100.0 + offset
+        store.write_normalized(
+            pd.DataFrame(
+                {
+                    "symbol": ["RELIANCE"],
+                    "exchange": ["NSE"],
+                    "trading_date": [trading_date.isoformat()],
+                    "open": [close - 1.0],
+                    "high": [close + 2.0],
+                    "low": [close - 2.0],
+                    "close": [close],
+                    "volume": [100000 + offset],
+                    "source": ["yfinance"],
+                    "ingestion_timestamp": [
+                        "2026-12-18T12:00:00Z"
+                    ],
+                }
+            )
+        )
+
+    monkeypatch.setattr(feature_engineer, "MARKET_DATA_STORE", store)
+    monkeypatch.setattr(feature_engineer, "PROCESSED_DIR", tmp_path / "processed")
+    universe = pd.DataFrame(
+        {
+            "symbol": ["RELIANCE"],
+            "close": [129.0],
+        }
+    )
+    sentiment = pd.DataFrame(
+        {
+            "symbol": ["RELIANCE"],
+            "raw_sentiment": [0.25],
+            "sentiment_momentum": [0.05],
+            "sentiment_volume": [1.2],
+            "sentiment_volatility": [0.10],
+        }
+    )
+
+    result = feature_engineer.build_feature_matrix(
+        universe,
+        end_date,
+        sentiment_df=sentiment,
+    )
+
+    assert result is not None
+    assert result["n_stocks"] == 1
+    assert tuple(result["xgb"]["symbol"]) == ("RELIANCE",)
+    assert result["xgb"].loc[0, "raw_sentiment"] == pytest.approx(0.25)
+    assert result["xgb"].loc[0, "close"] == pytest.approx(129.0)
+    assert {"ret_1d", "vol_ratio_5d", "rsi_14"}.issubset(
+        set(result["xgb"].columns)
+    )
+
+
+def test_s3_missing_canonical_market_data_raises_actionable_error(tmp_path, monkeypatch):
+    from satellites.s3_features import feature_engineer
+
+    monkeypatch.setattr(
+        feature_engineer,
+        "MARKET_DATA_STORE",
+        ParquetMarketDataStore(tmp_path / "missing_market"),
+    )
+
+    with pytest.raises(FileNotFoundError, match="Canonical normalized market data is missing"):
+        feature_engineer.load_price_history(
+            ["RELIANCE"],
+            date(2026, 12, 18),
+            lookback_days=120,
+        )

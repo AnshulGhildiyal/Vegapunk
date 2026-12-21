@@ -21,6 +21,90 @@ RAW_DIR   = Path(CONFIG["paths"]["data_raw"]) / "bhavcopy"
 PROC_DIR  = Path(CONFIG["paths"]["data_processed"])
 
 
+class FeatureArtifactError(ValueError):
+    """Raised when an S3 feature artifact is missing or unusable."""
+
+
+def load_feature_artifact(trading_date: date | str, proc_dir: Path | None = None) -> pd.DataFrame:
+    """Load and validate one S3 feature-artifact Parquet file."""
+    if isinstance(trading_date, str):
+        trading_date = date.fromisoformat(trading_date)
+
+    artifact_dir = proc_dir if proc_dir is not None else PROC_DIR
+    path = Path(artifact_dir) / f"features_{trading_date.isoformat()}.parquet"
+    if not path.exists():
+        raise FeatureArtifactError(
+            f"S3 feature artifact missing for {trading_date.isoformat()}: {path}"
+        )
+
+    features_df = pd.read_parquet(path)
+    required_columns = {"symbol", "date", "close"}
+    missing_columns = sorted(required_columns - set(features_df.columns))
+    if missing_columns:
+        raise FeatureArtifactError(
+            f"S3 feature artifact {path} is missing required columns: "
+            f"{', '.join(missing_columns)}"
+        )
+    if features_df.empty:
+        raise FeatureArtifactError(
+            f"S3 feature artifact {path} contains no feature records"
+        )
+
+    feature_columns = [
+        column
+        for column in features_df.columns
+        if column not in {"symbol", "date", "close"}
+    ]
+    if not feature_columns:
+        raise FeatureArtifactError(
+            f"S3 feature artifact {path} contains no feature columns"
+        )
+
+    null_columns = [
+        column
+        for column in ("symbol", "date")
+        if features_df[column].isna().any()
+    ]
+    if null_columns:
+        raise FeatureArtifactError(
+            f"S3 feature artifact {path} has missing identifier values in: "
+            f"{', '.join(null_columns)}"
+        )
+
+    try:
+        artifact_dates = pd.to_datetime(
+            features_df["date"],
+            errors="coerce",
+            format="mixed",
+        )
+    except (TypeError, ValueError) as exc:
+        raise FeatureArtifactError(
+            f"S3 feature artifact {path} contains an invalid date; "
+            f"expected all records for trading date "
+            f"{trading_date.isoformat()}"
+        ) from exc
+    if artifact_dates.isna().any():
+        raise FeatureArtifactError(
+            f"S3 feature artifact {path} contains null or unparseable dates; "
+            f"expected all records for trading date "
+            f"{trading_date.isoformat()}"
+        )
+    expected_date = pd.Timestamp(trading_date)
+    mismatched_dates = sorted(
+        {
+            artifact_date.date().isoformat()
+            for artifact_date in artifact_dates
+            if pd.Timestamp(artifact_date) != expected_date
+        }
+    )
+    if mismatched_dates:
+        raise FeatureArtifactError(
+            f"S3 feature artifact {path} contains dates {', '.join(mismatched_dates)}; "
+            f"expected trading date {trading_date.isoformat()} encoded in filename"
+        )
+    return features_df
+
+
 # XGBoost Config
 
 XGB_PARAMS = {
@@ -52,14 +136,19 @@ def load_all_features(start_date=date(2022, 1, 1), end_date=None):
     end     = pd.Timestamp(end_date)
 
     while current <= end:
-        path = PROC_DIR / f"features_{current.strftime('%Y-%m-%d')}.parquet"
+        trading_date = current.date()
+        path = PROC_DIR / f"features_{trading_date.isoformat()}.parquet"
         if path.exists():
-            df = pd.read_parquet(path)
+            df = load_feature_artifact(trading_date)
             frames.append(df)
         current += timedelta(days=1)
 
     if not frames:
-        return pd.DataFrame()
+        raise FeatureArtifactError(
+            f"No S3 feature artifacts found between "
+            f"{pd.Timestamp(start_date).date().isoformat()} and "
+            f"{pd.Timestamp(end_date).date().isoformat()} in {PROC_DIR}"
+        )
 
     result = pd.concat(frames).drop_duplicates(subset=["symbol", "date"])
     logger.info(f"[S4] Loaded features: {len(result)} rows from {len(frames)} days")
@@ -341,6 +430,19 @@ def predict_today(
     Loads the appropriate regime model and predicts on today's features.
     Uses relative ranking to split LONG/SHORT — avoids all-one-direction bias.
     """
+    if not isinstance(features_df, pd.DataFrame):
+        raise FeatureArtifactError("S4 forecasting input must be a pandas DataFrame")
+    if features_df.empty:
+        raise FeatureArtifactError("S4 forecasting input contains no feature records")
+    if "symbol" not in features_df.columns:
+        raise FeatureArtifactError(
+            "S4 forecasting input is missing required column: symbol"
+        )
+    if features_df["symbol"].isna().any():
+        raise FeatureArtifactError(
+            "S4 forecasting input contains missing symbol values"
+        )
+
     model_path = MODEL_DIR / f"xgb_{regime_label.lower()}.pkl"
 
     # Fallback chain: RANGING → TRENDING → any available
