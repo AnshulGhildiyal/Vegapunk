@@ -7,10 +7,18 @@ from datetime import date, timedelta
 from loguru import logger
 import yaml
 
+from vegapunk.market_data import (
+    MarketDataValidationError,
+    ParquetMarketDataStore,
+)
+
 with open("config/config.yaml") as f:
     CONFIG = yaml.safe_load(f)
 
 RAW_DIR = Path(CONFIG["paths"]["data_raw"]) / "bhavcopy"
+MARKET_DATA_STORE = ParquetMarketDataStore()
+MARKET_DATA_SOURCE = "yfinance"
+MARKET_DATA_EXCHANGE = CONFIG["s1"]["exchange"]
 
 
 def _local_path(dt: date) -> Path:
@@ -139,6 +147,32 @@ def download_bulk_history(end_date: date, days: int = 90) -> dict[str, pd.DataFr
 
         if records:
             df = pd.DataFrame(records)
+            try:
+                MARKET_DATA_STORE.ingest_bhavcopy(
+                    df,
+                    trading_date=dt_date,
+                    source=MARKET_DATA_SOURCE,
+                    exchange=MARKET_DATA_EXCHANGE,
+                )
+            except FileExistsError as exc:
+                logger.warning(
+                    f"[S1] Canonical market-data partition already exists "
+                    f"for {dt_date}: {exc}"
+                )
+                continue
+            except (MarketDataValidationError, ValueError) as exc:
+                logger.error(
+                    f"[S1] Rejected invalid downloaded market data "
+                    f"for {dt_date}: {exc}"
+                )
+                continue
+            except Exception as exc:
+                logger.error(
+                    f"[S1] Canonical market-data ingestion failed "
+                    f"for {dt_date}: {exc}"
+                )
+                continue
+
             df.to_parquet(local, index=False)
             daily_data[dt_date.isoformat()] = df
 
