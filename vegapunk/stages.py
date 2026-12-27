@@ -8,6 +8,7 @@ import pandas as pd
 from loguru import logger
 
 from vegapunk.contracts import PipelineContext
+from vegapunk.prediction_log import log_predictions
 from vegapunk.registry import SatelliteRegistry, StageDefinition
 
 
@@ -162,6 +163,17 @@ def _run_s4(
     predictions = predict_today(features.copy(), regime["regime_label"])
     if predictions is None or predictions.empty:
         raise RuntimeError("S4 produced no forecast signals")
+
+    trades_dir = context.config["paths"].get("data_trades")
+    if trades_dir:
+        log_predictions(
+            Path(trades_dir).parent / "records" / "predictions.sqlite3",
+            context.metadata.run_date,
+            predictions,
+            regime["regime_label"],
+            Path(context.config["paths"]["models_incumbent"])
+            / f"xgb_{regime['regime_label'].lower()}.pkl",
+        )
 
     limit = context.config["s4"].get("top_n_signals", 20)
     longs = predictions[predictions["direction"] == "LONG"].head(limit)

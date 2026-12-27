@@ -374,7 +374,8 @@ class PaperTrader:
 
             sizing = compute_position_size(
                 capital        = total_value,
-                win_prob       = win_prob,
+                # xgb_pred is P(price up), so a short wins with 1 - p.
+                win_prob       = 1 - win_prob if direction == "SHORT" else win_prob,
                 price          = price,
                 regime         = regime,
             )

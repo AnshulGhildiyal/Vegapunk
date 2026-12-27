@@ -169,6 +169,8 @@ def canonicalize_bhavcopy(
             "ingestion_timestamp": timestamp,
         }
     )
+    # Round all four alike; rounding only some creates false high/low breaches.
+    canonical[list(PRICE_COLUMNS)] = canonical[list(PRICE_COLUMNS)].astype(float).round(2)
     return validate_market_data(canonical)
 
 

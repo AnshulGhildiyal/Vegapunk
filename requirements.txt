@@ -9,6 +9,7 @@ click==8.3.3
 colorama==0.4.6
 curl-cffi==0.15.0
 duckdb==1.5.2
+feedparser==6.0.12
 filelock==3.25.2
 frozendict==2.4.7
 fsspec==2026.2.0

@@ -24,7 +24,7 @@ def test_short_entry_credits_sale_proceeds_and_preserves_equity(temporary_trader
             {
                 "symbol": "TEST",
                 "direction": "SHORT",
-                "xgb_pred": 0.60,
+                "xgb_pred": 0.40,
             }
         ]
     )
@@ -153,7 +153,7 @@ def test_short_exit_deducts_buyback_and_realizes_net_pnl(temporary_trader):
                 {
                     "symbol": "TEST",
                     "direction": "SHORT",
-                    "xgb_pred": 0.60,
+                    "xgb_pred": 0.40,
                 }
             ]
         ),

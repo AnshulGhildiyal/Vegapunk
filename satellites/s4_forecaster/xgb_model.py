@@ -10,13 +10,13 @@ import xgboost as xgb
 from sklearn.metrics import (
     accuracy_score, roc_auc_score, log_loss
 )
-import config
 
 with open("config/config.yaml") as f:
     CONFIG = yaml.safe_load(f)
 
 S4_CFG    = CONFIG["s4"]
 MODEL_DIR = Path(CONFIG["paths"]["models_incumbent"])
+CHALLENGER_DIR = Path(CONFIG["paths"]["models_challenger"])
 RAW_DIR   = Path(CONFIG["paths"]["data_raw"]) / "bhavcopy"
 PROC_DIR  = Path(CONFIG["paths"]["data_processed"])
 
@@ -165,7 +165,8 @@ def load_regime_map(start_date: str, end_date: str) -> dict:
         if path.exists():
             with open(path) as f:
                 data = json.load(f)
-            raw = data.get("raw_regime", -1)
+            # HMM state numbers are arbitrary: translate through the saved label.
+            raw = REGIME_IDS.get(data.get("regime_label"), -1)
             regime_map[current.strftime("%Y-%m-%d")] = raw
         current += timedelta(days=1)
 
@@ -300,7 +301,7 @@ def run_walk_forward_training(
 
 
 def save_best_models(regime_models: dict, feature_cols: list):
-    MODEL_DIR.mkdir(parents=True, exist_ok=True)
+    CHALLENGER_DIR.mkdir(parents=True, exist_ok=True)
 
     for regime_name, model_list in regime_models.items():
         if not model_list:
@@ -309,7 +310,7 @@ def save_best_models(regime_models: dict, feature_cols: list):
 
         # Take the most recent split's model
         best = max(model_list, key=lambda x: x["accuracy"])
-        model_path = MODEL_DIR / f"xgb_{regime_name.lower()}.pkl"
+        model_path = CHALLENGER_DIR / f"xgb_{regime_name.lower()}.pkl"
 
         with open(model_path, "wb") as f:
             pickle.dump(best["model"], f)
@@ -320,7 +321,7 @@ def save_best_models(regime_models: dict, feature_cols: list):
         )
 
     # Save feature column order
-    with open(MODEL_DIR / "feature_cols.json", "w") as f:
+    with open(CHALLENGER_DIR / "feature_cols.json", "w") as f:
         json.dump(feature_cols, f)
 
     logger.info(f"[S4] Feature columns saved: {len(feature_cols)} features")
@@ -390,8 +391,8 @@ def train_crisis_fallback(
     logger.success(f"[S4] CRISIS model trained: acc={acc:.4f} (n={len(X_train)})")
 
     # Save
-    MODEL_DIR.mkdir(parents=True, exist_ok=True)
-    with open(MODEL_DIR / "xgb_crisis.pkl", "wb") as f:
+    CHALLENGER_DIR.mkdir(parents=True, exist_ok=True)
+    with open(CHALLENGER_DIR / "xgb_crisis.pkl", "wb") as f:
         pickle.dump(model, f)
 
 def print_feature_importance(regime: str = "ranging"):
