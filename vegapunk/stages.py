@@ -224,7 +224,9 @@ def _run_s5(
         "succeeded": None,
         "error": None,
     }
-    if retraining_requested:
+    if retraining_requested and not context.config.get("s5", {}).get("auto_retrain", True):
+        logger.warning("[S5] Retraining recommended but auto_retrain is off")
+    elif retraining_requested:
         import subprocess
         import sys
 

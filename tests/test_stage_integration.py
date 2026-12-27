@@ -333,3 +333,17 @@ def test_weekend_forecasts_are_logged_under_the_last_session(monkeypatch, tmp_pa
 
     with closing(sqlite3.connect(tmp_path / "records" / "predictions.sqlite3")) as db:
         assert db.execute("SELECT run_date FROM predictions").fetchall() == [("2026-12-24",)]
+
+
+def test_retraining_can_be_switched_off_for_a_frozen_test(monkeypatch, tmp_path):
+    from satellites.s5_retraining import monitor
+
+    context = _context(tmp_path)
+    context.config["s5"] = {"auto_retrain": False}
+    monkeypatch.setattr(monitor, "run_monitoring", lambda: {"retrain_triggered": True})
+    monkeypatch.setattr(subprocess, "run", lambda *_, **__: pytest.fail("retraining started"))
+
+    result = stages._run_s5(context, {})
+
+    assert result["retraining"]["requested"] is True
+    assert result["retraining"]["attempted"] is False
