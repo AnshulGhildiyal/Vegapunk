@@ -1,0 +1,5364 @@
+[
+  {
+    "symbol": "NTPCGREEN",
+    "headline": "General Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MOTHERSON",
+    "headline": "General Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "BHARTIHEXA",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "DNAMEDIA",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "BHARTIARTL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "PANACEABIO",
+    "headline": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ONESOURCE",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SRIT",
+    "headline": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "PERSISTENT",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "CHOLAFIN",
+    "headline": "Qualified Institutional Placement",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "EDELWEISS",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "TBOTEK",
+    "headline": "Credit Rating",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SIEMENS",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "GABRIEL",
+    "headline": "General Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SIS",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "BKMINDST",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "DRREDDY",
+    "headline": "Change in Management",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "UDS",
+    "headline": "Action(s) taken or orders passed",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "AHLEAST",
+    "headline": "Action(s) taken or orders passed",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "UDS",
+    "headline": "General Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "POONAWALLA",
+    "headline": "ESOP/ESOS/ESPS",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "GLAXO",
+    "headline": "Action(s) taken or orders passed",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "RAMKY",
+    "headline": "Press Release",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "THOMASCOOK",
+    "headline": "General Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SOMANYCERA",
+    "headline": "Acquisition",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MAXESTATES",
+    "headline": "Acquisition",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "RAMKY",
+    "headline": "Bagging/Receiving of orders/contracts",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MANKIND",
+    "headline": "General Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SWSOLAR",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MPSLTD",
+    "headline": "Options to purchase securities",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "FUSIONCX",
+    "headline": "Press Release",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "INFY",
+    "headline": "General Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "CESC",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SBILIFE",
+    "headline": "General Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MARSONS",
+    "headline": "Shareholders meeting",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "TRUALT",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "TRUALT",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SILLVERTON",
+    "headline": "Action(s) initiated or orders passed",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "AONESTEELS",
+    "headline": "General Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "UNIONBANK",
+    "headline": "General Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "PRANAV",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ADANIPORTS",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "HORIZONIND",
+    "headline": "Acquisition",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "BIRLACABLE",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "INCRDFIN",
+    "headline": "Acquisition",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "BLS",
+    "headline": "General Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "EPL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "KALYANIFRG",
+    "headline": "Change in Company Secretary/Compliance Officer",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "BANKINDIA",
+    "headline": "General Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "PNGJL",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MOLBIO",
+    "headline": "Shareholders meeting",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "UNIONBANK",
+    "headline": "Change in Auditors",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "INTLCONV",
+    "headline": "Shareholders meeting",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "STEAMHOUSE",
+    "headline": "Clarification - Financial Results",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ARCIL",
+    "headline": "Clarification - Financial Results",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ATLASCYCLE",
+    "headline": "Clarification - Financial Results",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "LTM",
+    "headline": "Shareholders meeting",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "AVL",
+    "headline": "Clarification - Financial Results",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "JSWCEMENT",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "JAYBARMARU",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "NEOGEN",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "KPIL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SHAH",
+    "headline": "Shareholders meeting",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "NYKAA",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "NEOGEN",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ASPINWALL",
+    "headline": "Clarification - Financial Results",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "KAYNES",
+    "headline": "Press Release",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "UGROCAP",
+    "headline": "Allotment of Securities",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "IDEA",
+    "headline": "Action(s) taken or orders passed",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "RHIM",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MAYURUNIQ",
+    "headline": "Agreements",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "IREDA",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "RNBDENIMS",
+    "headline": "Clarification - Financial Results",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ALPINETEX",
+    "headline": "Clarification - Financial Results",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "PIIND",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "RUDRA",
+    "headline": "Clarification - Financial Results",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "KUSUMGAR",
+    "headline": "Clarification - Financial Results",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "DOLATALGO",
+    "headline": "Action(s) taken or orders passed",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "IDBI",
+    "headline": "General Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "STLTECH",
+    "headline": "Bagging/Receiving of orders/contracts",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "GOCOLORS",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ADVENTHTL",
+    "headline": "Shareholders meeting",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SHUKRAMED",
+    "headline": "Record Date",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "RHIM",
+    "headline": "General Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "OMFREIGHT",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SDBL",
+    "headline": "Credit Rating",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "GREENLAM",
+    "headline": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "AGASTYAEN",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "JKTYRE",
+    "headline": "Action(s) taken or orders passed",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MOTHERSON",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "USHAMART",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SHANKARA",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ITCHOTELS",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SHAH",
+    "headline": "Record Date",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "BLS",
+    "headline": "Sale or disposal",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SHUKRAMED",
+    "headline": "Shareholders meeting",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "AIIL",
+    "headline": "Cessation",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SHAH",
+    "headline": "Shareholders meeting",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SPANDANA",
+    "headline": "Committee Meeting Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "CMPDI",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MINDACORP",
+    "headline": "Credit Rating",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ANUHPHR",
+    "headline": "Agreements",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "IREDA",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "DRREDDY",
+    "headline": "Action(s) taken or orders passed",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ADSL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "VIPIND",
+    "headline": "Action(s) taken or orders passed",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ZYDUSLIFE",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "AUTOIND",
+    "headline": "Clarification - Financial Results",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "BRITANNIA",
+    "headline": "Action(s) taken or orders passed",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "IREDA",
+    "headline": "Change in Management",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "DEEPAKFERT",
+    "headline": "Action(s) taken or orders passed",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "BCPL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "AIROLAM",
+    "headline": "Clarification - Financial Results",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "CAPITALSFB",
+    "headline": "Appointment",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "DEVYANI",
+    "headline": "Resignation of Director/KMP/SMP",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "GARUDA",
+    "headline": "Shareholders meeting",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "KIOCL",
+    "headline": "Spurt in Volume",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MMTC",
+    "headline": "Spurt in Volume",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "NRAIL",
+    "headline": "Spurt in Volume",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "RML",
+    "headline": "Spurt in Volume",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "WSTCSTPAPR",
+    "headline": "Spurt in Volume",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "INDIANB",
+    "headline": "General Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SURYODAY",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SFCTECH",
+    "headline": "General Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "WAAREERTL",
+    "headline": "Bagging/Receiving of orders/contracts",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "GARUDA",
+    "headline": "Shareholders meeting",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "STYL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MOMSBELIEF",
+    "headline": "Price movement",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MSUMI",
+    "headline": "Shareholders meeting",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SUNSHINE",
+    "headline": "Price movement",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "GERMAN",
+    "headline": "Acquisition",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SHIVAUM",
+    "headline": "Price movement",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "DEVYANI",
+    "headline": "Change in Management",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "VISACHROME",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "KPIL",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "EDELWEISS",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MOTHERSON",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "BIRLANU",
+    "headline": "Agreements",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "VISACHROME",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SAMMAANCAP",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "NTPC",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "EMKAY",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "AEROFLEX",
+    "headline": "Shareholders meeting",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "THEINVEST",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "PRESTIGE",
+    "headline": "Shareholders meeting",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SAMBHV",
+    "headline": "Shareholders meeting",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "RKDL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ZYDUSLIFE",
+    "headline": "General Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SAMMAANCAP",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "GREENLAM",
+    "headline": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ZENSARTECH",
+    "headline": "Options to purchase securities",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ARSSBL",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "PATANJALI",
+    "headline": "General Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "METROBRAND",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "UNOMINDA",
+    "headline": "Issue of Securities",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SHUKRAMED",
+    "headline": "Shareholders meeting",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "UFBL",
+    "headline": "Analysts/Institutional Investor Meet/Con. Call Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "DCXINDIA",
+    "headline": "Change in Director(s)",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "IMFA",
+    "headline": "Analysts/Institutional Investor Meet/Con. Call Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SAMMAANCAP",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "TRIDENT",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "OMAXE",
+    "headline": "Acquisition",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SHALPAINTS",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "DMART",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SREEL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ZENSARTECH",
+    "headline": "General Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "INDIGO",
+    "headline": "Action(s) taken or orders passed",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "GICL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "VIYASH",
+    "headline": "ESOP/ESOS/ESPS",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "VAML",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "PAVNAIND",
+    "headline": "Demise",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "GRMOVER",
+    "headline": "Shareholders meeting",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ARIS",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SHIVAUM",
+    "headline": "Reply to Clarification- Financial results",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SOLARA",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MAHAPEXLTD",
+    "headline": "Clarification - Financial Results",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "JNPR",
+    "headline": "Commencement of commercial production/operations",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SUDARSCHEM",
+    "headline": "Other Restructuring",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "VAML",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "KRYSTAL",
+    "headline": "Bagging/Receiving of orders/contracts",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "RSWM",
+    "headline": "General Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ABFRL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SWARA",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MITSU",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "UFBL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "VAML",
+    "headline": "Public Announcement - Buyback of Shares",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "NYKAA",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SUDARCOLOR",
+    "headline": "Disclosure under SEBI Takeover Regulations",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ASALCBR",
+    "headline": "Clarification - Financial Results",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "NILASPACES",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "DTIL",
+    "headline": "Shareholders meeting",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "LOYALTEX",
+    "headline": "Clarification - Financial Results",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SHREDIGCEM",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "HATHWAY",
+    "headline": "Disclosure under SEBI Takeover Regulations",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "DOLPHIN",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "KUNDANMM",
+    "headline": "Clarification - Financial Results",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SUDARCOLOR",
+    "headline": "Acquisition",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "BLSE",
+    "headline": "Sale or disposal",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ALGOQUANT",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ASALCBR",
+    "headline": "Analysts/Institutional Investor Meet/Con. Call Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SUDARSCHEM",
+    "headline": "General Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "JKIL",
+    "headline": "Shareholders meeting",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MSTCLTD",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "JSLL",
+    "headline": "General Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "HSCL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "KOTAKBANK",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "JSLL",
+    "headline": "Outcome of Board Meeting",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MAHACOAL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "GPIL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "GPIL",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "JKIL",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "CSBBANK",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "VIYASH",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "TASTYBITE",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ALIVUS",
+    "headline": "Analysts/Institutional Investor Meet/Con. Call Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "UNOMINDA",
+    "headline": "General Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "INTEGRIS",
+    "headline": "Analysts/Institutional Investor Meet/Con. Call Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "NILAINFRA",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "GROWW",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "CRISIL",
+    "headline": "General Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "VERITASFIN",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "IRFC",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "DIGISPICE",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "CANBK",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "GTECJAINX",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "CARTRADE",
+    "headline": "Analysts/Institutional Investor Meet/Con. Call Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SURAJEST",
+    "headline": "Credit Rating",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "AARTIIND",
+    "headline": "Action(s) initiated or orders passed",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ELECTCAST",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "RSWM",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SURYALAXMI",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "JYOTHYLAB",
+    "headline": "Disclosure under SEBI Takeover Regulations",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "NCC",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "CHEMPLASTS",
+    "headline": "Shareholders meeting",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "RSWM",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MARUTI",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "CANFINHOME",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SITINET",
+    "headline": "Outcome of Board Meeting",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "BLUECOAST",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SHAREINDIA",
+    "headline": "Shareholders meeting",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "AGARWALEYE",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "PANACHE",
+    "headline": "Press Release",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MATANGI",
+    "headline": "Outcome of Board Meeting",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "CGCL",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SHIVAMAUTO",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "VCL",
+    "headline": "Shareholders meeting",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "VINDHYATEL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "RAYMONDLSL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "RENUKA",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "KISSHT",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "TOKYOPLAST",
+    "headline": "General Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MANALIPETC",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "RADICO",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "PODDARMENT",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "HGS",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "AGIIL",
+    "headline": "Press Release",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "DAMCAPITAL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "FEDFINA",
+    "headline": "Credit Rating",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ZETWERK",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "CYIENTDLM",
+    "headline": "General Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "WORTHPERI",
+    "headline": "General Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "RVNL",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SBIN",
+    "headline": "Press Release",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "KCPSUGIND",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "PRANAV",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SAURASHCEM",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "BBTC",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SANDHAR",
+    "headline": "General Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SRGHFL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SAURASHCEM",
+    "headline": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "HGS",
+    "headline": "General Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SKYGOLD",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "TRAVELFOOD",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "JUSTDIAL",
+    "headline": "Action(s) taken or orders passed",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SOUTHBANK",
+    "headline": "Analysts/Institutional Investor Meet/Con. Call Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "JUBLPHARMA",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "COHANCE",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MANGLMCEM",
+    "headline": "General Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "NAGREEKCAP",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "GICRE",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "GALAPREC",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "TOLINS",
+    "headline": "Reply to Clarification- Financial results",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MONTECARLO",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ABLBL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "CONCOR",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "CRAMC",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "BEDMUTHA",
+    "headline": "Outcome of Board Meeting",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "CROWN",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SUPRAJIT",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "INDLMETER",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "INDIAMART",
+    "headline": "Analysts/Institutional Investor Meet/Con. Call Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "HERITGFOOD",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "GUFICBIO",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "TVSMOTOR",
+    "headline": "Acquisition",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "HINDUNILVR",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "INDIAGLYCO",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "INDIGO",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "BALMLAWRIE",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ISHANCH",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "XCHANGING",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ANGELONE",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "NH",
+    "headline": "Analysts/Institutional Investor Meet/Con. Call Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "LALPATHLAB",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "FABTECH",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MUNJALAU",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "VNL",
+    "headline": "Resignation of Director/KMP/SMP",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "DELHIVERY",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ZODIAC",
+    "headline": "General Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MGEL",
+    "headline": "General Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "IDEAFORGE",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "TVSELECT",
+    "headline": "Shareholders meeting",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "BHARATRAS",
+    "headline": "Disclosure under SEBI Takeover Regulations",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "RPGLIFE",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "VNL",
+    "headline": "Resignation of Director/KMP/SMP",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "RAMCOCEM",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "NTPCGREEN",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ICICILIFE",
+    "headline": "General Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ZODIAC",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MARATHON",
+    "headline": "Resignation of Director/KMP/SMP",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "NAVA",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "BHARATRAS",
+    "headline": "Disclosure under SEBI Takeover Regulations",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SHAILY",
+    "headline": "Agreements",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SBIN",
+    "headline": "Change in Auditors",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "INDIASHLTR",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MARATHON",
+    "headline": "Resignation",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "BLS",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "NAVKARCORP",
+    "headline": "Shareholders meeting",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "WEWORK",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "LANCORHOL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SAKAR",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ORIENTELEC",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "CEATLTD",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "INOXINDIA",
+    "headline": "Disclosure under SEBI Takeover Regulations",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "NIMBSPROJ",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "CEIGALL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "PARAS",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ASIANPAINT",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ANSALAPI",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MEGASTAR",
+    "headline": "Disclosure under SEBI Takeover Regulations",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "HONASA",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ABCAPITAL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "BLUECHIP",
+    "headline": "Clarification - Financial Results",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ARCIL",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "DICIND",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "RAILTEL",
+    "headline": "Bagging/Receiving of orders/contracts",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "UTLSOLAR",
+    "headline": "Disclosure under SEBI Takeover Regulations",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MODISONLTD",
+    "headline": "Analysts/Institutional Investor Meet/Con. Call Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SHAH",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "RBA",
+    "headline": "Shareholders meeting",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SANATHAN",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SURYALAXMI",
+    "headline": "Disclosure under SEBI Takeover Regulations",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "NOVAAGRI",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ALPHAGEO",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "AJAXENGG",
+    "headline": "Analysts/Institutional Investor Meet/Con. Call Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "GEMAROMA",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "EMAMILTD",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "TRACXN",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SANSTAR",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MANAPPURAM",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "GAYAHWS",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "DAMODARIND",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "FDC",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "PACEDIGITK",
+    "headline": "Press Release",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ERIS",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SURYALAXMI",
+    "headline": "Disclosure under SEBI Takeover Regulations",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "TCIEXP",
+    "headline": "Symbol Change of company",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SANOFICONR",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "HIKAL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "AYMSYNTEX",
+    "headline": "Disclosure under SEBI Takeover Regulations",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "HUDCO",
+    "headline": "Credit Rating",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "NDGL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "DTIL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ADVENZYMES",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "DATAMATICS",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "PIDILITIND",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SAPPHIRE",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "TTKHLTCARE",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "BLISSGVS",
+    "headline": "Allotment of Securities",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "CANHLIFE",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "CARLINDIA",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MAHESHWARI",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "KEI",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "BTML",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SHYAMCENT",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "JUBLFOOD",
+    "headline": "General Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "AQYLON",
+    "headline": "Resignation of Director/KMP/SMP",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "JBMA",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "JUBLINGREA",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ICEMAKE",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "LOTUSDEV",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "GMRAIRPORT",
+    "headline": "Shareholders meeting",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SANGHVIMOV",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "GHCLTEXTIL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SINDHUTRAD",
+    "headline": "Disclosure under SEBI Takeover Regulations",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "IDEA",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "JBMA",
+    "headline": "General Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ARENTERP",
+    "headline": "Clarification - Financial Results",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "WCIL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "JUBLINGREA",
+    "headline": "Issue of Securities",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "PRECOT",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MANORG",
+    "headline": "Clarification - Financial Results",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "PDSL",
+    "headline": "Diversification/Disinvestment",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "CARLINDIA",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ALPSINDUS",
+    "headline": "Clarification - Financial Results",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "GUJALKALI",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "IKIO",
+    "headline": "General Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "GREENPANEL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "AQYLON",
+    "headline": "Appointment",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "WINDLAS",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "RVNL",
+    "headline": "Record Date",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ORTINGLOBE",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "AQYLON",
+    "headline": "Cessation",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "JUBLFOOD",
+    "headline": "Amalgamation/Merger",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "PASUPTAC",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MPSLTD",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "AMAGI",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "RVNL",
+    "headline": "Dividend",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SPENCERS",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "AQYLON",
+    "headline": "Appointment",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "CINELINE",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "IMAGICAA",
+    "headline": "Action(s) taken or orders passed",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "AQYLON",
+    "headline": "Appointment",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "CARLINDIA",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "HYUNDAI",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ATOMBERG",
+    "headline": "Giving guarantees/indemnity/ becoming a surety for third party",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "AQYLON",
+    "headline": "Outcome of Board Meeting",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SMT",
+    "headline": "Analysts/Institutional Investor Meet/Con. Call Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "GRAVITA",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "KSCL",
+    "headline": "Disclosure under SEBI Takeover Regulations",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "AGL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SUNCLAY",
+    "headline": "Resignation of Director/KMP/SMP",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "RCF",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MTNL",
+    "headline": "General Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "QUESS",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "WILLAMAGOR",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SRF",
+    "headline": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "AKSHAR",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "BLACKBUCK",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SUZLON",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ENDURANCE",
+    "headline": "Disclosure under SEBI Takeover Regulations",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "NCLIND",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "FERMENTA",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "CROMPTON",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "CARLINDIA",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "WAAREEENER",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "FACT",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "NLCINDIA",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "TORNTPOWER",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "VNL",
+    "headline": "Resignation",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ORIENTBELL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ADVANIHOTR",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ENDURANCE",
+    "headline": "Disclosure under SEBI Takeover Regulations",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "KPIGREEN",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MGL",
+    "headline": "Agreements",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MARSONS",
+    "headline": "Shareholders meeting",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SUNCLAY",
+    "headline": "Resignation",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ANDHRAPAP",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "BLACKBUCK",
+    "headline": "General Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MAHLOG",
+    "headline": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "DREAMFOLKS",
+    "headline": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "JETFREIGHT",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "DHUNINV",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ORIENTHOT",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "STAR",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "PFOCUS",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "HONAUT",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "BBOX",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "PENIND",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ZFCVINDIA",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "BONFIG",
+    "headline": "Appointment",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "BANARBEADS",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ZFCVINDIA",
+    "headline": "Action(s) taken or orders passed",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ALKYLAMINE",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MGL",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "INA",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ECLERX",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "VEEDOL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "POONAWALLA",
+    "headline": "Allotment of Securities",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "AGARIND",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "HYUNDAI",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ECLERX",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ULTRACEMCO",
+    "headline": "Action(s) taken or orders passed",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ORIENTBELL",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ULTRACEMCO",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ECLERX",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "HEXAGON",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SHIVALIK",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "JGCHEM",
+    "headline": "General Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ECLERX",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ECLERX",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "TERASOFT",
+    "headline": "Action(s) taken or orders passed",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "HEXAGON",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "STARCEMENT",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ATL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ADROITINFO",
+    "headline": "Press Release",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "HEXAGON",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SJS",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "AURUS",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MUKKA",
+    "headline": "Acquisition",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "LINC",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "NDLVENTURE",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "VBL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "FUSION",
+    "headline": "General Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SWANDEF",
+    "headline": "General Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "NECCLTD",
+    "headline": "Shareholders meeting",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "GMDCLTD",
+    "headline": "Press Release",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "TIRUMALCHM",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "GLENMARK",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "PNGJL",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "HEXT",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "DHAMPURSUG",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ABDL",
+    "headline": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "LALITHAA",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MENONBE",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "EMKAY",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "TTL",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "RAYMONDREL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "TTL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SBGLP",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "AVROIND",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SKIPPER",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SCHNEIDER",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "AYMSYNTEX",
+    "headline": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "IXIGO",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "KERNEX",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "JAIBALAJI",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SRD",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "RAYMOND",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "THYROCARE",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "INTEGRIS",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "PARKHOTELS",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "UNIVAFOODS",
+    "headline": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "AEROFLEX",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "GODREJCP",
+    "headline": "General Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SKIPPER",
+    "headline": "Action(s) initiated or orders passed",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "PARKHOTELS",
+    "headline": "Credit Rating",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "FRACTAL",
+    "headline": "Analysts/Institutional Investor Meet/Con. Call Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "IRIS",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ICICILIFE",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "TRAVELPLUS",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "WEBELSOLAR",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MANKIND",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ROUTE",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "RUCHIRA",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "PARKHOSPS",
+    "headline": "Shareholders meeting",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "NETWEB",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "CANBK",
+    "headline": "Change in Auditors",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "IRCON",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ACUTAAS",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ICDSLTD",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "JAYKAY",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "GLAXO",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "GRADIENTE",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MONEYBOXX",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "HCL-INSYS",
+    "headline": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ADVAIT",
+    "headline": "Resignation of Director/KMP/SMP",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "VESUVIUS",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "RKSWAMY",
+    "headline": "General Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "RSYSTEMS",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SDBL",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "OAL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "NORBTEAEXP",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MATANGI",
+    "headline": "Analysts/Institutional Investor Meet/Con. Call Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "APTECHT",
+    "headline": "Bagging/Receiving of orders/contracts",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ANSALAPI",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "IRCON",
+    "headline": "Record Date",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "IRCON",
+    "headline": "Dividend",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "CANDC",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "IIFL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "JAGRAN",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "NEPHROPLUS",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "TVSSRICHAK",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "JBFIND",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MMTC",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "GLAXO",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "JAINREC",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "CARYSIL",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "GODIGIT",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ESAFSFB",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "FINKURVE",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SMCGLOBAL",
+    "headline": "Action(s) initiated or orders passed",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SPMLINFRA",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "KARURVYSYA",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "21STCENMGM",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "DBOL",
+    "headline": "Shareholders meeting",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "DEEPINDS",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "THERMAX",
+    "headline": "Acquisition",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "OSWALSEEDS",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MSUMI",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SURYAROSNI",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MANAPPURAM",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "BAGFILMS",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ODIGMA",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "AONESTEELS",
+    "headline": "Press Release",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SURAJEST",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "NAVINFLUOR",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "GOLDIAM",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "VARROC",
+    "headline": "Allotment of Securities",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "RADIOCITY",
+    "headline": "General Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ARKADE",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "IFCI",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "PACEDIGITK",
+    "headline": "Bagging/Receiving of orders/contracts",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SWANCORP",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "NAVINFLUOR",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "HDFCBANK",
+    "headline": "ESOP/ESOS/ESPS",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "RUBYMILLS",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "CSBBANK",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "GOLDIAM",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "CREATIVEYE",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "BALLARPUR",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "COROMANDEL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "AIIL",
+    "headline": "General Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "FCL",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "NIBL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "UTKARSHBNK",
+    "headline": "General Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "FCL",
+    "headline": "Record Date",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "BANKINDIA",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "FCL",
+    "headline": "Shareholders meeting",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "LEMERITE",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "HERITGFOOD",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "CCAVENUE",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SAGCEM",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "CSLFINANCE",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "TCPLPACK",
+    "headline": "General Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "RATNAMANI",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "TRIDENT",
+    "headline": "Shareholders meeting",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "PRIVISCL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "HEROMOTORS",
+    "headline": "Reply to Clarification- Financial results",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "PANACEABIO",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ADVAIT",
+    "headline": "Resignation",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SAMBHAAV",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "DIAMINESQ",
+    "headline": "Reply to Clarification- Financial results",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "CSBBANK",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "NECLIFE",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "PANACEABIO",
+    "headline": "Bagging/Receiving of orders/contracts",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "NATCAPSUQ",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "BALLARPUR",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "TATAINVEST",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "BHANDARI",
+    "headline": "Clarification - Financial Results",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "M&M",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "HNDFDS",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "GRADIENTE",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "NEWGEN",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "NBCC",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MOLBIO",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "INSPIRISYS",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "DRCSYSTEMS",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ATHERENERG",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "AGASTYAEN",
+    "headline": "Clarification - Financial Results",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "PFOCUS",
+    "headline": "Sale or disposal",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "GODFRYPHLP",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "STYLEBAAZA",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SHUKRAMED",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "CEINSYS",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "GPPL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "FORTIS",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "AJMERA",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SWANDEF",
+    "headline": "Press Release",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "COCHINSHIP",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "PRITIKAUTO",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "NDRAUTO",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "BHARATSE",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SIYSIL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "GOODLUCK",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "KRBL",
+    "headline": "General Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "DIGJAMLMTD",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "JINDRILL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "CDSL",
+    "headline": "Press Release",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ICICIBANK",
+    "headline": "ESOP/ESOS/ESPS",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "INSECTICID",
+    "headline": "Shareholders meeting",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "WOCKPHARMA",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "GRADIENTE",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "EXICOM",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "INTERARCH",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "AEQUS",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ACL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "GANESHCP",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "GREENPLY",
+    "headline": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ANIKINDS",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "BDL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ARSSINFRA",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "DWARKESH",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "VESUVIUS",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "CENTEXT",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "WOCKPHARMA",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SAMMAANCAP",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ABREL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "JINDRILL",
+    "headline": "Credit Rating- Revision",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "CLEAN",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "RAJRILTD",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "BONDADA",
+    "headline": "Bagging/Receiving of orders/contracts",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MANINDS",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "VRLLOG",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MANGALAM",
+    "headline": "Amalgamation/Merger",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "RVHL",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SGFIN",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ZAGGLE",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "KALAMANDIR",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "DOLATALGO",
+    "headline": "Action(s) taken or orders passed",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "JISLJALEQS",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "HARIOMPIPE",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "NIPPOBATRY",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SHOPERSTOP",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "LASERPOWER",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MAHSEAMLES",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SYNGENE",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "JISLDVREQS",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "BIRLACORPN",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "IGPL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "TATASTEEL",
+    "headline": "Scheme of Arrangement",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "EMAMIREAL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ZAGGLE",
+    "headline": "Bagging/Receiving of orders/contracts",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "TATASTEEL",
+    "headline": "Amalgamation/Merger",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MOIL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SUDARSCHEM",
+    "headline": "Buyback",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "DCMSIL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SAHYADRI",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SUDARSCHEM",
+    "headline": "Outcome of Board Meeting",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "QUADFUTURE",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "JKIL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "BIRLACORPN",
+    "headline": "Credit Rating",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "GRASIM",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "HISARMETAL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "PRABHA",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "RAJRILTD",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "BIRLACORPN",
+    "headline": "Credit Rating",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "LOTUSEYE",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "FISCHER",
+    "headline": "Press Release (Revised)",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "VISHNU",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SALZERELEC",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "APLAPOLLO",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "BUILDPRO",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ARVIND",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "BCONCEPTS",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SUPRAJIT",
+    "headline": "Shareholders meeting",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SWANDEF",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ZEELEARN",
+    "headline": "Reply to Clarification- Financial results",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ANDHRSUGAR",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "DEEDEV",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "AUROPHARMA",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SHAKTIPUMP",
+    "headline": "Spurt in Volume",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "TIIL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "ZODIACLOTH",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "TECILCHEM",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "BANSWRAS",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "WHIRLPOOL",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "GRANULES",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "FIEMIND",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "NEULANDLAB",
+    "headline": "Copy of Newspaper Publication",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SEAMECLTD",
+    "headline": "Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "JAINREC",
+    "headline": "Reply to Clarification- Financial results",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "VINATIORGA",
+    "headline": "General Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "STEELXIND",
+    "headline": "Press Release",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "LUPIN",
+    "headline": "Press Release",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "NAHARPOLY",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "BHARATRAS",
+    "headline": "Spurt in Volume",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "PAISALO",
+    "headline": "Press Release",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "PAISALO",
+    "headline": "Press Release",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "PURVA",
+    "headline": "Press Release",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "BORORENEW",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "BORORENEW",
+    "headline": "Trading Window",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "MOTISONS",
+    "headline": "Rumour Verification - Regulation 30(11)",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "BOSCHLTD",
+    "headline": "General Updates",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "SMARTLINK",
+    "headline": "Action(s) initiated or orders passed",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "BAJAJELEC",
+    "headline": "Action(s) taken or orders passed",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  },
+  {
+    "symbol": "BAJAJELEC",
+    "headline": "Action(s) taken or orders passed",
+    "category": "",
+    "date": "2026-12-24",
+    "exchange": "NSE"
+  }
+]
