@@ -99,7 +99,9 @@ s6:
   circuit_breakers:
     level1_daily_drawdown_pct: 0.015
     level2_daily_drawdown_pct: 0.03
-    level3_weekly_drawdown_pct: 0.07
+    level3_weekly_drawdown_pct: 0.05   # below the best close of the last 5 sessions
+    weekly_window_sessions: 5
+    alltime_drawdown_stop_pct: 0.10    # stays on until scripts/reset_alltime_stop.py
   slippage_pct: 0.0007
 
 # --- S5: Retraining ---
@@ -110,3 +112,4 @@ s5:
   challenger_promotion_margin: 0.01
   holdout_days: 30
   retraining_check_days: 7
+  auto_retrain: false   # model work belongs on the experiments branch

@@ -129,3 +129,16 @@ def test_load_all_features_raises_when_no_s3_artifacts_exist(tmp_path, monkeypat
 def test_predict_today_rejects_invalid_feature_input(features_df):
     with pytest.raises(xgb_model.FeatureArtifactError):
         xgb_model.predict_today(features_df, "RANGING")
+
+
+def test_load_all_features_skips_holiday_reruns(tmp_path, monkeypatch):
+    """A holiday run re-saves the last session's rows; training must not crash on it."""
+    session = _feature_artifact("2026-12-24")
+    session.to_parquet(tmp_path / "features_2026-12-24.parquet", index=False)
+    session.to_parquet(tmp_path / "features_2026-12-25.parquet", index=False)
+    monkeypatch.setattr(xgb_model, "PROC_DIR", tmp_path)
+
+    loaded = xgb_model.load_all_features(date(2026, 12, 24), date(2026, 12, 25))
+
+    assert len(loaded) == 2
+    assert set(loaded["date"]) == {"2026-12-24"}

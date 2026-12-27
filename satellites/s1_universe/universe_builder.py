@@ -204,7 +204,7 @@ def build_universe(run_date: date) -> pd.DataFrame | None:
     logger.info(f"[S1] Building universe for {run_date}")
 
     # Check cache freshness before downloading
-    recent_cached = sorted(RAW_DIR.glob("bhavcopy_*.parquet"))
+    recent_cached = sorted((RAW_DIR / "bhavcopy").glob("bhavcopy_*.parquet"))
     last_cached_date = None
     if recent_cached:
         last_cached_date = date.fromisoformat(
@@ -212,7 +212,9 @@ def build_universe(run_date: date) -> pd.DataFrame | None:
         )
 
     if last_cached_date is None or (run_date - last_cached_date).days > 1:
-        download_bulk_history(end_date=run_date, days=90)
+        # Reach back to the last cached day so a long break leaves no hole.
+        days_missed = (run_date - last_cached_date).days if last_cached_date else 0
+        download_bulk_history(end_date=run_date, days=max(90, days_missed))
     else:
         logger.info(f"[S1] Cache fresh (last: {last_cached_date}) — skipping download")
 

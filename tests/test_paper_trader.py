@@ -24,7 +24,7 @@ def test_short_entry_credits_sale_proceeds_and_preserves_equity(temporary_trader
             {
                 "symbol": "TEST",
                 "direction": "SHORT",
-                "xgb_pred": 0.60,
+                "xgb_pred": 0.40,
             }
         ]
     )
@@ -153,7 +153,7 @@ def test_short_exit_deducts_buyback_and_realizes_net_pnl(temporary_trader):
                 {
                     "symbol": "TEST",
                     "direction": "SHORT",
-                    "xgb_pred": 0.60,
+                    "xgb_pred": 0.40,
                 }
             ]
         ),
@@ -526,3 +526,90 @@ def test_non_positive_or_invalid_equity_blocks_new_entries(temporary_trader):
     assert "NEW" not in trader.state["positions"], (
         "Invalid equity must not create a position"
     )
+
+
+def _set_history(trader, values, cash):
+    """values: {date: portfolio value}; the portfolio now holds only cash."""
+    trader.state["daily_log"] = [
+        {"date": day, "portfolio_value": value} for day, value in values.items()
+    ]
+    trader.state["peak_value"] = max(values.values())
+    trader.state["positions"] = {}
+    trader.state["cash"] = cash
+
+
+WEEK = {f"2027-01-{day:02d}": 500_000.0 for day in (4, 5, 6, 7, 8)}
+
+
+def test_weekly_limit_blocks_then_clears_by_itself(temporary_trader):
+    trader = temporary_trader
+    # A slow slide, so the daily limits stay quiet and only the weekly one fires.
+    _set_history(trader, {**WEEK, "2027-01-11": 492_000.0, "2027-01-12": 484_000.0}, 474_000.0)
+    assert trader.check_circuit_breakers({}, "2027-01-13") == "LEVEL3"
+
+    # Weekend and repeat rows must not use up the five sessions.
+    trader.state["daily_log"] += [
+        {"date": day, "portfolio_value": 474_000.0}
+        for day in ("2027-01-13", "2027-01-13", "2027-01-14", "2027-01-15",
+                    "2027-01-16", "2027-01-17")
+    ]
+    assert trader._recent_high("2027-01-18") == 492_000.0
+    assert trader.check_circuit_breakers({}, "2027-01-18") == "CLEAR"
+
+
+def test_weekly_limit_counts_starting_capital_for_a_new_portfolio(temporary_trader):
+    trader = temporary_trader
+    _set_history(trader, {"2027-01-04": 482_000.0}, 474_000.0)
+    trader.state["peak_value"] = 500_000.0
+    assert trader.check_circuit_breakers({}, "2027-01-05") == "LEVEL3"
+
+
+def test_alltime_stop_stays_on_after_recovery_but_exits_still_run(temporary_trader):
+    trader = temporary_trader
+    _set_history(trader, WEEK, 450_000.0)
+    assert trader.check_circuit_breakers({}, "2027-01-11") == "HALTED"
+    trader._save_state()
+
+    reloaded = PaperTrader()
+    reloaded.state["cash"] = 499_000.0
+    reloaded.state["positions"] = {
+        "OLD": {"shares": 10, "entry_price": 100.0, "entry_date": "2027-01-08",
+                "direction": "LONG", "win_prob": 0.6}
+    }
+    result = reloaded.run_day(
+        _signals("NEW"), {"OLD": 90.0, "NEW": 100.0}, "TRENDING", "2027-01-20"
+    )
+
+    assert result["circuit_breaker"] == "HALTED"
+    assert (result["entries"], result["exits"]) == (0, 1)
+
+
+def test_only_a_reset_clears_the_alltime_stop(temporary_trader):
+    from scripts.reset_alltime_stop import reset
+
+    trader = temporary_trader
+    with pytest.raises(ValueError, match="not active"):
+        reset(trader.state, "why", "2027-01-20")
+
+    _set_history(trader, {**WEEK, "2027-01-11": 449_000.0}, 449_000.0)
+    trader.check_circuit_breakers({}, "2027-01-11")
+    with pytest.raises(ValueError, match="reason"):
+        reset(trader.state, " ", "2027-01-20")
+    reset(trader.state, "reviewed the losses", "2027-01-20")
+
+    assert trader.state["peak_value"] == 449_000.0
+    assert trader.state["stop_resets"][0]["reason"] == "reviewed the losses"
+    assert trader.check_circuit_breakers({}, "2027-01-20") == "CLEAR"
+
+
+def test_crisis_regime_blocks_new_trades_but_not_exits(temporary_trader):
+    trader = temporary_trader
+    trader.state["positions"] = {
+        "OLD": {"shares": 10, "entry_price": 100.0, "entry_date": "2027-01-04",
+                "direction": "LONG", "win_prob": 0.6}
+    }
+    signals = pd.concat([_signals("A"), _signals("B", direction="SHORT")])
+
+    result = trader.run_day(signals, {"OLD": 90.0, "A": 100.0, "B": 100.0}, "CRISIS", "2027-01-05")
+
+    assert (result["entries"], result["exits"]) == (0, 1)

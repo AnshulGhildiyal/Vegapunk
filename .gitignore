@@ -219,3 +219,9 @@ __marimo__/
 
 data/processed/
 data/records/
+
+# Rebuilt by scripts/build_market_data.py
+data/market_data/
+
+# Scheduled paper-run status and logs
+logs/paper_test/

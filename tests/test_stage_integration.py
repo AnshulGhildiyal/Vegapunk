@@ -305,3 +305,45 @@ def test_real_s5_rejects_invalid_monitoring_output(monkeypatch, tmp_path):
 
     with pytest.raises(RuntimeError, match="invalid monitoring result"):
         stages._run_s5(_context(tmp_path), {})
+
+
+def test_weekend_forecasts_are_logged_under_the_last_session(monkeypatch, tmp_path):
+    from contextlib import closing
+    import sqlite3
+
+    from satellites.s4_forecaster import xgb_model
+
+    context = _context(tmp_path, run_date="2026-12-27")  # a Sunday
+    context.config["paths"]["data_trades"] = str(tmp_path / "trades")
+    monkeypatch.setattr(
+        xgb_model,
+        "predict_today",
+        lambda *_: pd.DataFrame(
+            {"symbol": ["TCS"], "direction": ["LONG"], "xgb_pred": [0.7]}
+        ),
+    )
+
+    stages._run_s4(
+        context,
+        {
+            "S3": {"features": pd.DataFrame({"symbol": ["TCS"], "date": ["2026-12-24"]})},
+            "S7": {"regime": {"regime_label": "RANGING"}},
+        },
+    )
+
+    with closing(sqlite3.connect(tmp_path / "records" / "predictions.sqlite3")) as db:
+        assert db.execute("SELECT run_date FROM predictions").fetchall() == [("2026-12-24",)]
+
+
+def test_retraining_can_be_switched_off_for_a_frozen_test(monkeypatch, tmp_path):
+    from satellites.s5_retraining import monitor
+
+    context = _context(tmp_path)
+    context.config["s5"] = {"auto_retrain": False}
+    monkeypatch.setattr(monitor, "run_monitoring", lambda: {"retrain_triggered": True})
+    monkeypatch.setattr(subprocess, "run", lambda *_, **__: pytest.fail("retraining started"))
+
+    result = stages._run_s5(context, {})
+
+    assert result["retraining"]["requested"] is True
+    assert result["retraining"]["attempted"] is False

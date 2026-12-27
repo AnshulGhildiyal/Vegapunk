@@ -12,6 +12,7 @@ import yaml
 
 from satellites.s6_executor.transaction_costs import compute_costs
 from satellites.s6_executor.position_sizer import compute_position_size
+from vegapunk.trading_calendar import latest_session, sessions_back
 
 with open("config/config.yaml") as f:
     CONFIG = yaml.safe_load(f)
@@ -19,6 +20,7 @@ with open("config/config.yaml") as f:
 S6_CFG   = CONFIG["s6"]
 CB_CFG   = S6_CFG["circuit_breakers"]
 TRADE_DIR = Path(CONFIG["paths"]["data_trades"])
+NO_ENTRY_LEVELS = ("LEVEL2", "LEVEL3", "HALTED")
 
 
 class PaperTrader:
@@ -120,10 +122,26 @@ class PaperTrader:
         return total_value - yesterday
 
     # Circuit Breakers 
+    def _recent_high(self, run_date: str) -> float:
+        """Best closing value over the last few trading sessions before run_date."""
+        session = latest_session(run_date)
+        start = sessions_back(session, CB_CFG["weekly_window_sessions"])
+        # Weekend and repeat runs share a session, so the last row for each wins.
+        closes = {}
+        for row in self.state["daily_log"]:
+            value = row.get("portfolio_value")
+            if row.get("date") and isinstance(value, (int, float)) and math.isfinite(value):
+                closes[latest_session(row["date"])] = value
+        earlier = {day: v for day, v in closes.items() if day < session}
+        window = [v for day, v in earlier.items() if day >= start]
+        if not earlier or min(earlier) > start:
+            window.append(self.initial_capital)  # portfolio is younger than the window
+        return max(window) if window else earlier[max(earlier)]
+
     def check_circuit_breakers(self, current_prices: dict, run_date: str) -> str:
         """
         Checks all circuit breaker levels.
-        Returns: 'CLEAR', 'LEVEL1', 'LEVEL2', 'LEVEL3'
+        Returns: 'CLEAR', 'LEVEL1', 'LEVEL2', 'LEVEL3' or 'HALTED'
         """
         total_value = self.portfolio_value(current_prices)
         previous_value = (
@@ -136,10 +154,29 @@ class PaperTrader:
         if total_value > self.state["peak_value"]:
             self.state["peak_value"] = total_value
 
-        weekly_dd = (self.state["peak_value"] - total_value) / self.state["peak_value"]
+        # All-time stop: once set, only scripts/reset_alltime_stop.py clears it.
+        alltime_dd = 1 - total_value / self.state["peak_value"]
+        if (
+            not self.state.get("alltime_stop")
+            and total_value
+            <= self.state["peak_value"] * (1 - CB_CFG["alltime_drawdown_stop_pct"])
+        ):
+            self.state["alltime_stop"] = {
+                "date": run_date,
+                "value": round(total_value, 2),
+                "peak": round(self.state["peak_value"], 2),
+            }
+        if self.state.get("alltime_stop"):
+            logger.warning(
+                f"[S6] ⛔ ALL-TIME STOP — {alltime_dd:.1%} below peak; "
+                "no new trades until it is reset by hand"
+            )
+            return "HALTED"
 
-        if weekly_dd >= CB_CFG["level3_weekly_drawdown_pct"]:
-            logger.warning(f"[S6] ⛔ CIRCUIT BREAKER LEVEL 3 — weekly DD {weekly_dd:.1%}")
+        recent_high = self._recent_high(run_date)
+        weekly_dd = 1 - total_value / recent_high
+        if total_value <= recent_high * (1 - CB_CFG["level3_weekly_drawdown_pct"]):
+            logger.warning(f"[S6] ⛔ CIRCUIT BREAKER LEVEL 3 — {weekly_dd:.1%} below 5-session high")
             return "LEVEL3"
 
         if (
@@ -324,12 +361,13 @@ class PaperTrader:
         entries = []
 
         cb = self.state.get("circuit_breaker", "CLEAR")
-        if cb in ["LEVEL2", "LEVEL3"]:
+        if cb in NO_ENTRY_LEVELS:
             logger.warning(f"[S6] Circuit breaker {cb} — no entries")
             return entries
 
-        # In CRISIS regime — no new SHORT positions (too risky)
-        allow_short = (regime != "CRISIS")
+        if regime == "CRISIS":
+            logger.warning("[S6] CRISIS regime — no new trades; exits still run")
+            return entries
 
         for _, signal in signals.iterrows():
             symbol    = signal["symbol"]
@@ -355,10 +393,6 @@ class PaperTrader:
                 )
                 continue
 
-        # Skip shorts in crisis or if not allowed
-            if direction == "SHORT" and not allow_short:
-                continue
-
             total_value = self.portfolio_value(current_prices)
             gross_exposure = self.gross_exposure(current_prices)
             if (
@@ -374,7 +408,8 @@ class PaperTrader:
 
             sizing = compute_position_size(
                 capital        = total_value,
-                win_prob       = win_prob,
+                # xgb_pred is P(price up), so a short wins with 1 - p.
+                win_prob       = 1 - win_prob if direction == "SHORT" else win_prob,
                 price          = price,
                 regime         = regime,
             )
@@ -493,7 +528,7 @@ class PaperTrader:
         exits   = self.check_exits(current_prices, run_date)
         entries = []
 
-        if cb_level not in ["LEVEL2", "LEVEL3"] and signals is not None and not signals.empty:
+        if cb_level not in NO_ENTRY_LEVELS and signals is not None and not signals.empty:
             entries = self.enter_positions(signals, current_prices, regime, run_date)
 
         # Refresh valuation after trades

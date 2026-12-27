@@ -8,6 +8,7 @@ import pandas as pd
 from loguru import logger
 
 from vegapunk.contracts import PipelineContext
+from vegapunk.prediction_log import log_predictions
 from vegapunk.registry import SatelliteRegistry, StageDefinition
 
 
@@ -163,6 +164,23 @@ def _run_s4(
     if predictions is None or predictions.empty:
         raise RuntimeError("S4 produced no forecast signals")
 
+    trades_dir = context.config["paths"].get("data_trades")
+    if trades_dir:
+        # On weekends/holidays the prices are from the last session, so log that date.
+        session = (
+            str(features["date"].max())[:10]
+            if "date" in features.columns
+            else context.metadata.run_date
+        )
+        log_predictions(
+            Path(trades_dir).parent / "records" / "predictions.sqlite3",
+            session,
+            predictions,
+            regime["regime_label"],
+            Path(context.config["paths"]["models_incumbent"])
+            / f"xgb_{regime['regime_label'].lower()}.pkl",
+        )
+
     limit = context.config["s4"].get("top_n_signals", 20)
     longs = predictions[predictions["direction"] == "LONG"].head(limit)
     shorts = predictions[predictions["direction"] == "SHORT"].tail(limit)
@@ -206,7 +224,9 @@ def _run_s5(
         "succeeded": None,
         "error": None,
     }
-    if retraining_requested:
+    if retraining_requested and not context.config.get("s5", {}).get("auto_retrain", True):
+        logger.warning("[S5] Retraining recommended but auto_retrain is off")
+    elif retraining_requested:
         import subprocess
         import sys
 

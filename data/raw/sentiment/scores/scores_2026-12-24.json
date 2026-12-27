@@ -1,0 +1,437 @@
+{
+  "RELIANCE": {
+    "score": -0.0256,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] General Updates"
+  },
+  "TCS": {
+    "score": -0.0523,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Record Date"
+  },
+  "HDFCBANK": {
+    "score": -0.0651,
+    "reasoning": "Based on 9 headlines",
+    "key_signal": "[NEWS] HDFC Bank share price prediction for Monday (28 Dec 2026): HDFC Bank Falls 0.60% to Rs 859.80"
+  },
+  "INFY": {
+    "score": 0.1785,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] NSE rises 5.5% to enter India's top 10 most valuable companies list; overtakes L&T, LIC, Info"
+  },
+  "ICICIBANK": {
+    "score": 0.1324,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] ICICI Bank, Divi's among 14 NSE 500 stocks hit new highs in Muhurat session - Business Standa"
+  },
+  "HINDUNILVR": {
+    "score": -0.0988,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] HUL faces margin pressure as crude prices surge and input costs rise - Livemint"
+  },
+  "SBIN": {
+    "score": -0.0884,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] State Bank Of India Share Price Declines; SBI Valuation - Univest"
+  },
+  "BHARTIARTL": {
+    "score": 0.0953,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Key facts: NSE:BHARTIARTL 10.71M subs; tariff hike; Starlink data - TradingView"
+  },
+  "KOTAKBANK": {
+    "score": 0.0302,
+    "reasoning": "Based on 9 headlines",
+    "key_signal": "[NEWS] Kotak Mahindra Bank Shares Fall 3% As Investors React To Margin Pressure - HDFC Sky"
+  },
+  "LT": {
+    "score": -0.0952,
+    "reasoning": "Based on 4 headlines",
+    "key_signal": "[NSE] Amalgamation/Merger"
+  },
+  "AXISBANK": {
+    "score": -0.0322,
+    "reasoning": "Based on 3 headlines",
+    "key_signal": "[NSE] Trading Window"
+  },
+  "ASIANPAINT": {
+    "score": 0.0299,
+    "reasoning": "Based on 9 headlines",
+    "key_signal": "[NEWS] Indian Oil, IndiGo, Asian Paints: Oil-sensitive stocks fall as crude prices jump due to Trump"
+  },
+  "TITAN": {
+    "score": -0.0403,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Trading Window"
+  },
+  "BAJFINANCE": {
+    "score": -0.0565,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Appointment"
+  },
+  "WIPRO": {
+    "score": -0.035,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] General Updates"
+  },
+  "NESTLEIND": {
+    "score": -0.0447,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Trading Window"
+  },
+  "ONGC": {
+    "score": -0.0788,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Action(s) taken or orders passed"
+  },
+  "NTPC": {
+    "score": -0.13,
+    "reasoning": "Based on 9 headlines",
+    "key_signal": "[NEWS] NTPC Limited Fined \u20b910.86 Lakh by NSE and BSE for Independent Director Non-Compliance - scanx"
+  },
+  "POWERGRID": {
+    "score": -0.0447,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Trading Window"
+  },
+  "TECHM": {
+    "score": -0.035,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] General Updates"
+  },
+  "HCLTECH": {
+    "score": -0.0525,
+    "reasoning": "Based on 3 headlines",
+    "key_signal": "[NSE] Updates"
+  },
+  "TATASTEEL": {
+    "score": -0.0079,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Tata Steel shares rise 2%. Why brokerages remain bullish; see up to 30% upside potential - Th"
+  },
+  "ADANIENT": {
+    "score": -0.0379,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] News Verification"
+  },
+  "ADANIPORTS": {
+    "score": 0.1661,
+    "reasoning": "Based on 9 headlines",
+    "key_signal": "[NEWS] Adani Ports Q1 FY27 Beat Fails to Impress; Shares Slide Despite Strong Results - NiftyTrader"
+  },
+  "DRREDDY": {
+    "score": -0.1715,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Dr. Reddy's Laboratories DRREDDY Trading Window Closure - Kalkine India"
+  },
+  "GRASIM": {
+    "score": -0.0026,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Adani Enterprises, Grasim lead Nifty gainers; Tech Mahindra, HUL among top losers on Thursday"
+  },
+  "HINDALCO": {
+    "score": -0.3355,
+    "reasoning": "Based on 3 headlines",
+    "key_signal": "[NSE] Loss of Share Certificates"
+  },
+  "JSWSTEEL": {
+    "score": -0.051,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Updates"
+  },
+  "M&M": {
+    "score": 0.1207,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Auto stocks slide as November sales miss estimates; TVS Motor, M&M, Hero MotoCorp fall up to "
+  },
+  "BRITANNIA": {
+    "score": 0.0603,
+    "reasoning": "Based on 9 headlines",
+    "key_signal": "[NEWS] Britannia, Nestle, ITC: FMCG stocks decline as SC orders separate warning labels for high sug"
+  },
+  "COALINDIA": {
+    "score": -0.0537,
+    "reasoning": "Based on 3 headlines",
+    "key_signal": "[NSE] Reply to Clarification- Financial results"
+  },
+  "BPCL": {
+    "score": -0.0447,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Press Release"
+  },
+  "TATACONSUM": {
+    "score": -0.0447,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Trading Window"
+  },
+  "SBILIFE": {
+    "score": -0.1328,
+    "reasoning": "Based on 9 headlines",
+    "key_signal": "[NEWS] SBI Life Falls The Most In Eight Months After Large Trade On NSE - NDTV Profit"
+  },
+  "PIDILITIND": {
+    "score": -0.1005,
+    "reasoning": "Based on 9 headlines",
+    "key_signal": "[NEWS] Pidilite Industries Share Price Falls 3.61%: Price Action - Univest"
+  },
+  "DABUR": {
+    "score": -0.0382,
+    "reasoning": "Based on 3 headlines",
+    "key_signal": "[NSE] Trading Window"
+  },
+  "GODREJCP": {
+    "score": -0.2394,
+    "reasoning": "Based on 9 headlines",
+    "key_signal": "[NEWS] Godrej Consumer Products shares fall 5% to 52-week low on subdued guidance in analyst meet; w"
+  },
+  "COLPAL": {
+    "score": -0.0447,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Trading Window"
+  },
+  "BOSCHLTD": {
+    "score": 0.1872,
+    "reasoning": "Based on 9 headlines",
+    "key_signal": "[NEWS] Bosch Ltd. (BOSCHLTD) Share Price rises 6.98% as stock trades near lifetime high - Univest"
+  },
+  "SIEMENS": {
+    "score": -0.0571,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Siemens Energy India shares fall 2.26% in early trade - Moneycontrol.com"
+  },
+  "LUPIN": {
+    "score": -0.0668,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Lupin Shares Fall Despite Japanese Biosimilar Approval - Kalkine India"
+  },
+  "AUROPHARMA": {
+    "score": -0.1139,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Aurobindo Pharma, Biocon, Glenmark shares fall over 5%; here is why pharma stocks are falling"
+  },
+  "GLENMARK": {
+    "score": 0.2089,
+    "reasoning": "Based on 9 headlines",
+    "key_signal": "[NEWS] Pharma stocks rally: Aurobindo, Divi's, Glenmark, Symbiotec hit new highs - Business Standard"
+  },
+  "LALPATHLAB": {
+    "score": -0.0085,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NSE] Trading Window"
+  },
+  "BALKRISIND": {
+    "score": -0.0447,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Trading Window"
+  },
+  "HDFCAMC": {
+    "score": -0.0065,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] ESOP/ESOS/ESPS"
+  },
+  "ICICIGI": {
+    "score": -0.0273,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Trading Window"
+  },
+  "SBICARD": {
+    "score": -0.0211,
+    "reasoning": "Based on 3 headlines",
+    "key_signal": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates"
+  },
+  "CHOLAFIN": {
+    "score": 0.0323,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Cholamandalam Investment (NSE:CHOLAFIN) Completes QIP Raising Rs 3,000 Crore on 24 December 2"
+  },
+  "M&MFIN": {
+    "score": -0.0423,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Appointment"
+  },
+  "RECLTD": {
+    "score": -0.035,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] General Updates"
+  },
+  "PFC": {
+    "score": -0.035,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] General Updates"
+  },
+  "IRFC": {
+    "score": -0.2127,
+    "reasoning": "Based on 9 headlines",
+    "key_signal": "[NEWS] AMFI Rejig 2027: NSE and Jio Platforms Eye Large-Cap Status While Vedanta, IRFC and HDFC AMC "
+  },
+  "HUDCO": {
+    "score": -0.0002,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] HUDCO-NBCC Pact For Delhi Project; Shares Down 1.37% - HDFC Sky"
+  },
+  "MANAPPURAM": {
+    "score": 0.2184,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] 5 Gold Loan NBFC Stocks India 2026: Strong Roadmaps - Univest"
+  },
+  "SHRIRAMFIN": {
+    "score": -0.0701,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Action(s) taken or orders passed"
+  },
+  "POLICYBZR": {
+    "score": -0.0358,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Outcome of Board Meeting"
+  },
+  "PAYTM": {
+    "score": -0.0542,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Acquisition"
+  },
+  "NYKAA": {
+    "score": -0.021,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Nykaa Trading Window Closure Dec 2026 | NSE:NYKAA - Kalkine India"
+  },
+  "DELHIVERY": {
+    "score": 0.0348,
+    "reasoning": "Based on 9 headlines",
+    "key_signal": "[NEWS] Best Logistics Stocks in India 2027: CONCOR, Blue Dart, Delhivery - Univest"
+  },
+  "IRCTC": {
+    "score": -0.0482,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Record Date"
+  },
+  "CONCOR": {
+    "score": 0.164,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] CONCOR: Why Jefferies sees 27% upside potential despite 2-year slump - The Financial Express"
+  },
+  "TATAPOWER": {
+    "score": -0.0419,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Trading Window"
+  },
+  "TORNTPOWER": {
+    "score": 0.0279,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] 5 these stocks India 2026: Strong Future Roadmaps - Univest"
+  },
+  "CESC": {
+    "score": -0.0639,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Why Is CESC Share Price Falling Key Reasons 2026 - Univest"
+  },
+  "NHPC": {
+    "score": -0.0378,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Trading Window"
+  },
+  "SJVN": {
+    "score": -0.0563,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Updates"
+  },
+  "OBEROIRLTY": {
+    "score": -0.0542,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Acquisition"
+  },
+  "PRESTIGE": {
+    "score": 0.0159,
+    "reasoning": "Based on 9 headlines",
+    "key_signal": "[NEWS] FY27 real estate pre-sales on track; Prestige, Lodha, ABREL top bets: Ambit - Business Standa"
+  },
+  "BRIGADE": {
+    "score": -0.0447,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Press Release"
+  },
+  "ZYDUSLIFE": {
+    "score": -0.0656,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] GIFT Nifty up 50 pts; FirstCry, Adani Ports, IOCL, SpiceJet, Zydus Life among top stocks in f"
+  },
+  "GLAXO": {
+    "score": 0.046,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] GSK India Q2 Results: PAT Rises 31% To \u20b9335 Crore As General Medicines, Vaccines And Oncology"
+  },
+  "GRANULES": {
+    "score": 0.2038,
+    "reasoning": "Based on 9 headlines",
+    "key_signal": "[NEWS] Granules India Consolidated June 2026 Net Sales at Rs 1,476.77 crore, up 22.04% Y-o-Y - Money"
+  },
+  "TATACHEM": {
+    "score": -0.0447,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Trading Window"
+  },
+  "COROMANDEL": {
+    "score": 0.1006,
+    "reasoning": "Based on 9 headlines",
+    "key_signal": "[NEWS] Tech analysts expect up to 15% upside in these 4 agriculture-related shares - Business Standa"
+  },
+  "IOC": {
+    "score": -0.049,
+    "reasoning": "Based on 3 headlines",
+    "key_signal": "[NSE] Updates"
+  },
+  "NATIONALUM": {
+    "score": -0.0447,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Trading Window"
+  },
+  "MGL": {
+    "score": -0.0924,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] MGL Q2 revenue rose 24% but profit fell 29% on margin - Multibagg AI"
+  },
+  "VOLTAS": {
+    "score": -0.0447,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Trading Window"
+  },
+  "WHIRLPOOL": {
+    "score": 0.1075,
+    "reasoning": "Based on 9 headlines",
+    "key_signal": "[NEWS] Whirlpool of India shares jump 20% today; here's what analysts say - Business Today"
+  },
+  "DMART": {
+    "score": -0.1146,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Radhakishan Damani-owned stock gets bearish call; brokerage sees shift in consumer habits as "
+  },
+  "BATAINDIA": {
+    "score": -0.0394,
+    "reasoning": "Based on 2 headlines",
+    "key_signal": "[NSE] Trading Window"
+  },
+  "MANYAVAR": {
+    "score": -0.0447,
+    "reasoning": "Based on 1 headlines",
+    "key_signal": "[NSE] Trading Window"
+  },
+  "CANFINHOME": {
+    "score": -0.0235,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Can Fin Homes CANFINHOME Board Meeting Interim Dividend FY27 - Kalkine India"
+  },
+  "FORTIS": {
+    "score": 0.1288,
+    "reasoning": "Based on 9 headlines",
+    "key_signal": "[NEWS] Fortis says it is \u2018complete stranger\u2019 to Daiichi-Singh Brothers dispute after SC allows foren"
+  },
+  "NH": {
+    "score": 0.1545,
+    "reasoning": "Based on 10 headlines",
+    "key_signal": "[NEWS] Ceigall India shares soar 5% on bagging \u20b9705 crore EPC order from MoRTH in Arunanchal Pradesh"
+  },
+  "THYROCARE": {
+    "score": 0.0388,
+    "reasoning": "Based on 9 headlines",
+    "key_signal": "[NEWS] Thyrocare Technologies Limited reports revenue of INR 270.8 Cr in Q2 FY27, with a growth of 2"
+  }
+}
