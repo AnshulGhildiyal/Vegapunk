@@ -166,9 +166,15 @@ def _run_s4(
 
     trades_dir = context.config["paths"].get("data_trades")
     if trades_dir:
+        # On weekends/holidays the prices are from the last session, so log that date.
+        session = (
+            str(features["date"].max())[:10]
+            if "date" in features.columns
+            else context.metadata.run_date
+        )
         log_predictions(
             Path(trades_dir).parent / "records" / "predictions.sqlite3",
-            context.metadata.run_date,
+            session,
             predictions,
             regime["regime_label"],
             Path(context.config["paths"]["models_incumbent"])

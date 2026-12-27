@@ -822,3 +822,20 @@ def test_s3_missing_canonical_market_data_raises_actionable_error(tmp_path, monk
             date(2026, 12, 18),
             lookback_days=120,
         )
+
+
+def test_download_reaches_back_over_a_long_break(tmp_path, monkeypatch):
+    from satellites.s1_universe import universe_builder
+
+    (tmp_path / "bhavcopy").mkdir()
+    (tmp_path / "bhavcopy" / "bhavcopy_2026-08-31.parquet").touch()
+    monkeypatch.setattr(universe_builder, "RAW_DIR", tmp_path)
+    monkeypatch.setattr(universe_builder, "get_last_trading_day", lambda _: None)
+    calls = []
+    monkeypatch.setattr(
+        universe_builder, "download_bulk_history", lambda **kwargs: calls.append(kwargs)
+    )
+
+    universe_builder.build_universe(date(2026, 12, 24))
+
+    assert calls == [{"end_date": date(2026, 12, 24), "days": 115}]

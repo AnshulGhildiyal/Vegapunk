@@ -25,6 +25,10 @@ class FeatureArtifactError(ValueError):
     """Raised when an S3 feature artifact is missing or unusable."""
 
 
+class FeatureDateMismatchError(FeatureArtifactError):
+    """Raised when an artifact's rows are not for the date in its filename."""
+
+
 def load_feature_artifact(trading_date: date | str, proc_dir: Path | None = None) -> pd.DataFrame:
     """Load and validate one S3 feature-artifact Parquet file."""
     if isinstance(trading_date, str):
@@ -98,7 +102,7 @@ def load_feature_artifact(trading_date: date | str, proc_dir: Path | None = None
         }
     )
     if mismatched_dates:
-        raise FeatureArtifactError(
+        raise FeatureDateMismatchError(
             f"S3 feature artifact {path} contains dates {', '.join(mismatched_dates)}; "
             f"expected trading date {trading_date.isoformat()} encoded in filename"
         )
@@ -132,6 +136,7 @@ def load_all_features(start_date=date(2022, 1, 1), end_date=None):
     if end_date is None:
         end_date = date.today() - timedelta(days=10)
     frames = []
+    skipped = 0
     current = pd.Timestamp(start_date)
     end     = pd.Timestamp(end_date)
 
@@ -139,9 +144,15 @@ def load_all_features(start_date=date(2022, 1, 1), end_date=None):
         trading_date = current.date()
         path = PROC_DIR / f"features_{trading_date.isoformat()}.parquet"
         if path.exists():
-            df = load_feature_artifact(trading_date)
-            frames.append(df)
+            try:
+                frames.append(load_feature_artifact(trading_date))
+            except FeatureDateMismatchError:
+                # Runs on holidays/weekends re-save the previous session's rows.
+                skipped += 1
         current += timedelta(days=1)
+
+    if skipped:
+        logger.warning(f"[S4] Skipped {skipped} feature files not dated to their own session")
 
     if not frames:
         raise FeatureArtifactError(
